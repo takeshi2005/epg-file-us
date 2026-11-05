@@ -1,0 +1,2145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="hbo">
+  <channel id="hbo-east">
+    <display-name lang="en">HBO East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-east">
+    <display-name lang="en">HBO2 East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-east">
+    <display-name lang="en">HBO Signature East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-east">
+    <display-name lang="en">HBO Comedy East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-east">
+    <display-name lang="en">HBO Zone East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-east">
+    <display-name lang="en">HBO Latino East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-west">
+    <display-name lang="en">HBO West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-west">
+    <display-name lang="en">HBO2 West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-west">
+    <display-name lang="en">HBO Signature West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-west">
+    <display-name lang="en">HBO Comedy West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-west">
+    <display-name lang="en">HBO Zone West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-west">
+    <display-name lang="en">HBO Latino West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <programme channel="hbo-zone-east" start="20270102001700 -0500" stop="20270102020000 -0500">
+    <title lang="en">Your Highness</title>
+    <desc lang="en">Noble Prince Fabious and his slacker brother, Thadeous, embark on a quest to free a princess from an evil sorcerer. Along the way, the bickering brothers encounter traitorous knights, perverted wizards, naked nymphs, and the vengeful warrior Isabel.</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20270102002000 -0500" stop="20270102004600 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102002000 -0500" stop="20270102004600 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102003200 -0500" stop="20270102022000 -0500">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102003800 -0500" stop="20270102014000 -0500">
+    <title lang="en">That's Amore</title>
+    <desc lang="en">Tanya and Portia embark on a whirlwind excursion with Quentin and Jack. Unsure what to believe, Harper gets real with Cam and Daphne.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ObET-/YKsCRitu1X02411Zw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102004600 -0500" stop="20270102024200 -0500">
+    <title lang="en">If I Had Legs I'd Kick You</title>
+    <desc lang="en">With her life crashing down around her, Linda (Rose Byrne) attempts to navigate her child's mysterious illness, her absent husband, a missing person, and an increasingly hostile relationship with her therapist.</desc>
+    <date>2025</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Nn68S/HSEvYkY58ZcWUpzrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102004600 -0500" stop="20270102024200 -0500">
+    <title lang="en">If I Had Legs I'd Kick You</title>
+    <desc lang="en">With her life crashing down around her, Linda (Rose Byrne) attempts to navigate her child's mysterious illness, her absent husband, a missing person, and an increasingly hostile relationship with her therapist.</desc>
+    <date>2025</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Nn68S/HSEvYkY58ZcWUpzrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102014000 -0500" stop="20270102024300 -0500">
+    <title lang="en">Abductions</title>
+    <desc lang="en">Ethan grows suspicious of Cam. Tanya gives Portia an opaque warning about Jack. Lucia helps the Di Grassos search for long-lost relatives.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/go5CW/fZbeousQKOM-L-m3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102014200 -0500" stop="20270102043900 -0500">
+    <title lang="en">The Batman</title>
+    <desc lang="en">Robert Pattinson stars in the dual role of Gotham City's vigilante detective and his alter ego, reclusive billionaire Bruce Wayne.</desc>
+    <date>2022</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102020000 -0500" stop="20270102034100 -0500">
+    <title lang="en">A Minecraft Movie</title>
+    <desc lang="en">Four misfits are pulled through a portal into the Overworld, a cubic wonderland of imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected expert crafter, Steve.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102022000 -0500" stop="20270102040300 -0500">
+    <title lang="en">My Girl</title>
+    <desc lang="en">A lonely 11-year-old girl learns important lessons about life -- and death -- during the summer of 1972 in this touching comedy-drama.</desc>
+    <date>1991</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Period Piece</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20270102024200 -0500" stop="20270102030700 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102024200 -0500" stop="20270102030700 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102024300 -0500" stop="20270102040100 -0500">
+    <title lang="en">Arrivederci</title>
+    <desc lang="en">Albie asks Dominic for a karmic payment to help Lucia. Tanya grows wary of Quentin’s motives. Ethan confronts Cam.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yFAiC/Idz4E-oSuXFwO3H8A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102030700 -0500" stop="20270102044300 -0500">
+    <title lang="en">They Will Kill You</title>
+    <desc lang="en">A young woman must survive the night at the Virgil, a demonic cult's mysterious and twisted death trap of a lair, before becoming their next offering.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/F69Xj/whi0XDUufa1MVk1Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102030700 -0500" stop="20270102044300 -0500">
+    <title lang="en">They Will Kill You</title>
+    <desc lang="en">A young woman must survive the night at the Virgil, a demonic cult's mysterious and twisted death trap of a lair, before becoming their next offering.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/F69Xj/whi0XDUufa1MVk1Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102001700 -0800" stop="20270102020000 -0800">
+    <title lang="en">Your Highness</title>
+    <desc lang="en">Noble Prince Fabious and his slacker brother, Thadeous, embark on a quest to free a princess from an evil sorcerer. Along the way, the bickering brothers encounter traitorous knights, perverted wizards, naked nymphs, and the vengeful warrior Isabel.</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102002000 -0800" stop="20270102004600 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102002000 -0800" stop="20270102004600 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102003200 -0800" stop="20270102022000 -0800">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102003800 -0800" stop="20270102014000 -0800">
+    <title lang="en">That's Amore</title>
+    <desc lang="en">Tanya and Portia embark on a whirlwind excursion with Quentin and Jack. Unsure what to believe, Harper gets real with Cam and Daphne.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ObET-/YKsCRitu1X02411Zw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102034100 -0500" stop="20270102060500 -0500">
+    <title lang="en">Hook</title>
+    <desc lang="en">Middle-aged lawyer Peter Banning has forgotten that he was once the legendary Peter Pan. But when his children are abducted by Captain Hook, Tinkerbell helps Peter return to Neverland to reclaim his youthful spirit in order to challenge is old nemesis.</desc>
+    <date>1991</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102004600 -0800" stop="20270102024200 -0800">
+    <title lang="en">If I Had Legs I'd Kick You</title>
+    <desc lang="en">With her life crashing down around her, Linda (Rose Byrne) attempts to navigate her child's mysterious illness, her absent husband, a missing person, and an increasingly hostile relationship with her therapist.</desc>
+    <date>2025</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Nn68S/HSEvYkY58ZcWUpzrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102004600 -0800" stop="20270102024200 -0800">
+    <title lang="en">If I Had Legs I'd Kick You</title>
+    <desc lang="en">With her life crashing down around her, Linda (Rose Byrne) attempts to navigate her child's mysterious illness, her absent husband, a missing person, and an increasingly hostile relationship with her therapist.</desc>
+    <date>2025</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Nn68S/HSEvYkY58ZcWUpzrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102040100 -0500" stop="20270102050200 -0500">
+    <title lang="en">Same Spirits, New Forms</title>
+    <desc lang="en">As a new round of guests arrives at the White Lotus Thailand, Belinda settles in, Chelsea deals with a moody Rick, the Ratliffs go separate ways, and Kate, Laurie, and Jaclyn kick off a girls' trip.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102040300 -0500" stop="20270102054200 -0500">
+    <title lang="en">Nanny McPhee</title>
+    <desc lang="en">In this wickedly charming tale, Emma Thompson portrays a mysterious woman with special powers who enters the household of the recently widowed Mr. Brown and attempts to tame his seven children.</desc>
+    <date>2005</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102043900 -0500" stop="20270102050500 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102014000 -0800" stop="20270102024300 -0800">
+    <title lang="en">Abductions</title>
+    <desc lang="en">Ethan grows suspicious of Cam. Tanya gives Portia an opaque warning about Jack. Lucia helps the Di Grassos search for long-lost relatives.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/go5CW/fZbeousQKOM-L-m3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102014200 -0800" stop="20270102043900 -0800">
+    <title lang="en">The Batman</title>
+    <desc lang="en">Robert Pattinson stars in the dual role of Gotham City's vigilante detective and his alter ego, reclusive billionaire Bruce Wayne.</desc>
+    <date>2022</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20270102044300 -0500" stop="20270102063700 -0500">
+    <title lang="en">Mother Mary</title>
+    <desc lang="en">Long-buried wounds rise to the surface when iconic pop star Mother Mary (Anne Hathaway) reunites with her estranged best friend and former costume designer Sam Anselm (Michaela Coel) on the eve of her comeback performance.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/NCRyn/qIg7SPX3UiX8RKZcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102044300 -0500" stop="20270102063700 -0500">
+    <title lang="en">Mother Mary</title>
+    <desc lang="en">Long-buried wounds rise to the surface when iconic pop star Mother Mary (Anne Hathaway) reunites with her estranged best friend and former costume designer Sam Anselm (Michaela Coel) on the eve of her comeback performance.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/NCRyn/qIg7SPX3UiX8RKZcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102020000 -0800" stop="20270102034100 -0800">
+    <title lang="en">A Minecraft Movie</title>
+    <desc lang="en">Four misfits are pulled through a portal into the Overworld, a cubic wonderland of imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected expert crafter, Steve.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102050200 -0500" stop="20270102060500 -0500">
+    <title lang="en">Special Treatments</title>
+    <desc lang="en">Timothy gets distressing updates about his business, Chelsea connects with expat Chloe, and Gaitok shares his feelings with Mook.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102050500 -0500" stop="20270102064000 -0500">
+    <title lang="en">Taken 2</title>
+    <desc lang="en">Retired CIA agent Bryan Mills must use every trick in his infinite arsenal to survive when he and his family are targeted by a vengeful Albanian crime lord in Istanbul.</desc>
+    <date>2012</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102022000 -0800" stop="20270102040300 -0800">
+    <title lang="en">My Girl</title>
+    <desc lang="en">A lonely 11-year-old girl learns important lessons about life -- and death -- during the summer of 1972 in this touching comedy-drama.</desc>
+    <date>1991</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Period Piece</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102054200 -0500" stop="20270102071700 -0500">
+    <title lang="en">Hop</title>
+    <desc lang="en">E.B., the Easter Bunny's son, decides to leave the family business to become a famous drummer in Los Angeles.</desc>
+    <date>2011</date>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cvG8i/4hCjxMzArRKlHxtKQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102024200 -0800" stop="20270102030700 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102024200 -0800" stop="20270102030700 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102024300 -0800" stop="20270102040100 -0800">
+    <title lang="en">Arrivederci</title>
+    <desc lang="en">Albie asks Dominic for a karmic payment to help Lucia. Tanya grows wary of Quentin’s motives. Ethan confronts Cam.</desc>
+    <date>2022</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yFAiC/Idz4E-oSuXFwO3H8A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102060500 -0500" stop="20270102070500 -0500">
+    <title lang="en">The Meaning of Dreams</title>
+    <desc lang="en">Jaclyn pushes the idea of a vacation fling on Laurie. Chelsea finds herself in a perilous situation. Gaitok worries about a reprimand.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102060500 -0500" stop="20270102073200 -0500">
+    <title lang="en">Critical Incident: Death at the Border</title>
+    <desc lang="en">CRITICAL INCIDENT revisits the 2010 death of Anastasio Hernández-Rojas, an undocumented Mexican immigrant who died while in custody at the border.</desc>
+    <date>2025</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102030700 -0800" stop="20270102044300 -0800">
+    <title lang="en">They Will Kill You</title>
+    <desc lang="en">A young woman must survive the night at the Virgil, a demonic cult's mysterious and twisted death trap of a lair, before becoming their next offering.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/F69Xj/whi0XDUufa1MVk1Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102030700 -0800" stop="20270102044300 -0800">
+    <title lang="en">They Will Kill You</title>
+    <desc lang="en">A young woman must survive the night at the Virgil, a demonic cult's mysterious and twisted death trap of a lair, before becoming their next offering.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/F69Xj/whi0XDUufa1MVk1Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102063700 -0500" stop="20270102073900 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102063700 -0500" stop="20270102073900 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102064000 -0500" stop="20270102083400 -0500">
+    <title lang="en">Barbie</title>
+    <desc lang="en">To live in Barbie Land is to be a perfect being in a perfect place. Unless you have a full-on existential crisis. Or you're a Ken.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102034100 -0800" stop="20270102060500 -0800">
+    <title lang="en">Hook</title>
+    <desc lang="en">Middle-aged lawyer Peter Banning has forgotten that he was once the legendary Peter Pan. But when his children are abducted by Captain Hook, Tinkerbell helps Peter return to Neverland to reclaim his youthful spirit in order to challenge is old nemesis.</desc>
+    <date>1991</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102040100 -0800" stop="20270102050200 -0800">
+    <title lang="en">Same Spirits, New Forms</title>
+    <desc lang="en">As a new round of guests arrives at the White Lotus Thailand, Belinda settles in, Chelsea deals with a moody Rick, the Ratliffs go separate ways, and Kate, Laurie, and Jaclyn kick off a girls' trip.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102040300 -0800" stop="20270102054200 -0800">
+    <title lang="en">Nanny McPhee</title>
+    <desc lang="en">In this wickedly charming tale, Emma Thompson portrays a mysterious woman with special powers who enters the household of the recently widowed Mr. Brown and attempts to tame his seven children.</desc>
+    <date>2005</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102070500 -0500" stop="20270102080600 -0500">
+    <title lang="en">Hide or Seek</title>
+    <desc lang="en">Jaclyn looks for a different scene. Piper asks for Lochlan’s support before sharing a life update. Chelsea finally gets Rick to open up.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102071700 -0500" stop="20270102074700 -0500">
+    <title lang="en">Night Moves</title>
+    <desc lang="en">Robert and Frances start their new, single lives after signing divorce papers.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mvAA9/eQjemXHXCTZh4e0Ig.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102073200 -0500" stop="20270102092700 -0500">
+    <title lang="en">The Alabama Solution</title>
+    <desc lang="en">Inside one of the nation's deadliest prison systems, incarcerated men defy the odds to expose a cover-up.</desc>
+    <date>2025</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/qZmvB/rhEho4wlKQ8YxrbLw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102073900 -0500" stop="20270102084500 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102073900 -0500" stop="20270102084500 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102043900 -0800" stop="20270102050500 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102044300 -0800" stop="20270102063700 -0800">
+    <title lang="en">Mother Mary</title>
+    <desc lang="en">Long-buried wounds rise to the surface when iconic pop star Mother Mary (Anne Hathaway) reunites with her estranged best friend and former costume designer Sam Anselm (Michaela Coel) on the eve of her comeback performance.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/NCRyn/qIg7SPX3UiX8RKZcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102044300 -0800" stop="20270102063700 -0800">
+    <title lang="en">Mother Mary</title>
+    <desc lang="en">Long-buried wounds rise to the surface when iconic pop star Mother Mary (Anne Hathaway) reunites with her estranged best friend and former costume designer Sam Anselm (Michaela Coel) on the eve of her comeback performance.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/NCRyn/qIg7SPX3UiX8RKZcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102074700 -0500" stop="20270102081700 -0500">
+    <title lang="en">Happy Now?</title>
+    <desc lang="en">Frances deals with Lila's bad attitude and a surprise setup, while Robert reconnects with the sexually adventurous Janice.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3fJ7F/mRHVYcjuzKj3SwP2A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102050200 -0800" stop="20270102060500 -0800">
+    <title lang="en">Special Treatments</title>
+    <desc lang="en">Timothy gets distressing updates about his business, Chelsea connects with expat Chloe, and Gaitok shares his feelings with Mook.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102050500 -0800" stop="20270102064000 -0800">
+    <title lang="en">Taken 2</title>
+    <desc lang="en">Retired CIA agent Bryan Mills must use every trick in his infinite arsenal to survive when he and his family are targeted by a vengeful Albanian crime lord in Istanbul.</desc>
+    <date>2012</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102080600 -0500" stop="20270102090800 -0500">
+    <title lang="en">Full-Moon Party</title>
+    <desc lang="en">As things get wild during the Full Moon festivities, Rick visits an old friend, and Belinda shares her suspicions about a hotel guest.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102081700 -0500" stop="20270102084600 -0500">
+    <title lang="en">Worth It</title>
+    <desc lang="en">Frances is inspired by an unknown artist. Robert encounters a sexy, opinionated realtor.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/p4YFr/tIaS4_OAv2m9tjI7Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102083400 -0500" stop="20270102090000 -0500">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102054200 -0800" stop="20270102071700 -0800">
+    <title lang="en">Hop</title>
+    <desc lang="en">E.B., the Easter Bunny's son, decides to leave the family business to become a famous drummer in Los Angeles.</desc>
+    <date>2011</date>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cvG8i/4hCjxMzArRKlHxtKQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102084500 -0500" stop="20270102111600 -0500">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102084500 -0500" stop="20270102111600 -0500">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102084600 -0500" stop="20270102091600 -0500">
+    <title lang="en">Ohio</title>
+    <desc lang="en">In Ohio, Robert and Frances reminisce about happier times and deal with Robert's overbearing sister, Cathy.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/O3bHW/zJttE6AlhQIUT2XdQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102090000 -0500" stop="20270102100200 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102060500 -0800" stop="20270102070500 -0800">
+    <title lang="en">The Meaning of Dreams</title>
+    <desc lang="en">Jaclyn pushes the idea of a vacation fling on Laurie. Chelsea finds herself in a perilous situation. Gaitok worries about a reprimand.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102060500 -0800" stop="20270102073200 -0800">
+    <title lang="en">Critical Incident: Death at the Border</title>
+    <desc lang="en">CRITICAL INCIDENT revisits the 2010 death of Anastasio Hernández-Rojas, an undocumented Mexican immigrant who died while in custody at the border.</desc>
+    <date>2025</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Investigation</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102090800 -0500" stop="20270102101200 -0500">
+    <title lang="en">Denials</title>
+    <desc lang="en">In the wake of the festivities, Laurie finds herself feeling deceived by Jaclyn, while Saxon tries to bury what happened the night before.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102091600 -0500" stop="20270102094600 -0500">
+    <title lang="en">Breaking the Ice</title>
+    <desc lang="en">Frances learns that Robert has a new woman in his life, and enlists Diane and Dallas to get intel on her before Lila's 13th birthday party.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/12IrG/MEjlRR7FhYPO1tbbg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102092700 -0500" stop="20270102100600 -0500">
+    <title lang="en">Armed Only With a Camera: The Life and Death of Brent Renaud</title>
+    <desc lang="en">An intimate portrait of documentary filmmaker Brent Renaud, the first American journalist killed while covering the war in Ukraine.</desc>
+    <date>2025</date>
+    <category lang="en">Biographies</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l43o8/ODg6KjVKfnznIms7A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102063700 -0800" stop="20270102073900 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102063700 -0800" stop="20270102073900 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102064000 -0800" stop="20270102083400 -0800">
+    <title lang="en">Barbie</title>
+    <desc lang="en">To live in Barbie Land is to be a perfect being in a perfect place. Unless you have a full-on existential crisis. Or you're a Ken.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102094600 -0500" stop="20270102101500 -0500">
+    <title lang="en">Losing It</title>
+    <desc lang="en">Frances and Robert try to establish new ground rules for the kids, and for their own dating behavior.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/dmbEZ/HVLJjlCXZAeP41COg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102100200 -0500" stop="20270102110700 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102070500 -0800" stop="20270102080600 -0800">
+    <title lang="en">Hide or Seek</title>
+    <desc lang="en">Jaclyn looks for a different scene. Piper asks for Lochlan’s support before sharing a life update. Chelsea finally gets Rick to open up.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102100600 -0500" stop="20270102115100 -0500">
+    <title lang="en">Practical Magic</title>
+    <desc lang="en">For witches Sally and Gillian Owens, falling in love is the trickiest spell of all as the sisters struggle to break a centuries-old family curse in which any man who dares to love an Owens woman is doomed to an untimely death!</desc>
+    <date>1998</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102101200 -0500" stop="20270102111200 -0500">
+    <title lang="en">Killer Instincts</title>
+    <desc lang="en">Belinda brings Zion to Chloe’s expat party. Saxon confronts Tim about how strange he’s been acting. Gaitok and Mook have their first date.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102101500 -0500" stop="20270102104500 -0500">
+    <title lang="en">Going, Going...Gone</title>
+    <desc lang="en">Frances makes a connection with an art-world bigwig. Robert balks at starting a business with Jackie.</desc>
+    <date>2017</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xkp4V/Ip9eF7QXlGRa2ZEEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102071700 -0800" stop="20270102074700 -0800">
+    <title lang="en">Night Moves</title>
+    <desc lang="en">Robert and Frances start their new, single lives after signing divorce papers.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mvAA9/eQjemXHXCTZh4e0Ig.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102073200 -0800" stop="20270102092700 -0800">
+    <title lang="en">The Alabama Solution</title>
+    <desc lang="en">Inside one of the nation's deadliest prison systems, incarcerated men defy the odds to expose a cover-up.</desc>
+    <date>2025</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/qZmvB/rhEho4wlKQ8YxrbLw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102073900 -0800" stop="20270102084500 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102073900 -0800" stop="20270102084500 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102104500 -0500" stop="20270102111700 -0500">
+    <title lang="en">Alone Again, Naturally</title>
+    <desc lang="en">Frances needs Robert's help. Diane falls off the wagon.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/soIjj/bL9X2X-hwUY_LCx7w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102074700 -0800" stop="20270102081700 -0800">
+    <title lang="en">Happy Now?</title>
+    <desc lang="en">Frances deals with Lila's bad attitude and a surprise setup, while Robert reconnects with the sexually adventurous Janice.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3fJ7F/mRHVYcjuzKj3SwP2A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102080600 -0800" stop="20270102090800 -0800">
+    <title lang="en">Full-Moon Party</title>
+    <desc lang="en">As things get wild during the Full Moon festivities, Rick visits an old friend, and Belinda shares her suspicions about a hotel guest.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102110700 -0500" stop="20270102114600 -0500">
+    <title lang="en">Episode 1</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_pDCF/w1EuJvPtBc8M5l3MQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102111200 -0500" stop="20270102123900 -0500">
+    <title lang="en">Amor Fati</title>
+    <desc lang="en">Laurie, Jaclyn, and Kate reckon with their friendship. Timothy comes up with a shocking plan for his family. Belinda considers a deal.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20270102111600 -0500" stop="20270102114200 -0500">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102111600 -0500" stop="20270102114200 -0500">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102111700 -0500" stop="20270102114600 -0500">
+    <title lang="en">Charred</title>
+    <desc lang="en">Frances and Robert discover that their new lives are more complicated than anticipated.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_65pQ/H7rZHFsGxR_JBqkoA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102081700 -0800" stop="20270102084600 -0800">
+    <title lang="en">Worth It</title>
+    <desc lang="en">Frances is inspired by an unknown artist. Robert encounters a sexy, opinionated realtor.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/p4YFr/tIaS4_OAv2m9tjI7Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102083400 -0800" stop="20270102090000 -0800">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102114200 -0500" stop="20270102131100 -0500">
+    <title lang="en">Marc by Sofia</title>
+    <desc lang="en">An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.</desc>
+    <date>2025</date>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WbIzY/8cZL-z5lIyqKhykMg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102114200 -0500" stop="20270102131100 -0500">
+    <title lang="en">Marc by Sofia</title>
+    <desc lang="en">An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.</desc>
+    <date>2025</date>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WbIzY/8cZL-z5lIyqKhykMg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102084500 -0800" stop="20270102111600 -0800">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102084500 -0800" stop="20270102111600 -0800">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102114600 -0500" stop="20270102121500 -0500">
+    <title lang="en">Miami</title>
+    <desc lang="en">Robert admits to pre-wedding jitters as Frances prepares for a weekend getaway with Henry.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EdsMc/PR6JRXWmryq9nnkng.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102084600 -0800" stop="20270102091600 -0800">
+    <title lang="en">Ohio</title>
+    <desc lang="en">In Ohio, Robert and Frances reminisce about happier times and deal with Robert's overbearing sister, Cathy.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/O3bHW/zJttE6AlhQIUT2XdQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102114600 -0500" stop="20270102122300 -0500">
+    <title lang="en">Episode 2</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ylCah/nXn9HfIVuQsmw16DQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102115100 -0500" stop="20270102140100 -0500">
+    <title lang="en">Practical Magic 2</title>
+    <desc lang="en">PRACTICAL MAGIC 2 returns to a world steeped in moonlit mischief and powerful ancestral magic, as the Owens sisters must confront the dark curse that threatens to unravel their family once and for all.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Dramas</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xF7fP/tPQkW8dyFtqVQeWJA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102090000 -0800" stop="20270102100200 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102090800 -0800" stop="20270102101200 -0800">
+    <title lang="en">Denials</title>
+    <desc lang="en">In the wake of the festivities, Laurie finds herself feeling deceived by Jaclyn, while Saxon tries to bury what happened the night before.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102121500 -0500" stop="20270102124400 -0500">
+    <title lang="en">Gaps &amp; Bunches</title>
+    <desc lang="en">Frances and Robert disagree on how to handle Tom's college application process.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/AXv6D/yatiNaJXwqXF4s5og.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102091600 -0800" stop="20270102094600 -0800">
+    <title lang="en">Breaking the Ice</title>
+    <desc lang="en">Frances learns that Robert has a new woman in his life, and enlists Diane and Dallas to get intel on her before Lila's 13th birthday party.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/12IrG/MEjlRR7FhYPO1tbbg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102122300 -0500" stop="20270102140600 -0500">
+    <title lang="en">The Slightest Touch</title>
+    <desc lang="en">Born with a rare and devastating condition, Emma Fogarty sets out to complete the Dublin Marathon with her longtime friend Colin Farrell.</desc>
+    <date>2026</date>
+    <category lang="en">Biographies</category>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Health</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6oQOa/mCaikgqwyE6Oj0LIQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102092700 -0800" stop="20270102100600 -0800">
+    <title lang="en">Armed Only With a Camera: The Life and Death of Brent Renaud</title>
+    <desc lang="en">An intimate portrait of documentary filmmaker Brent Renaud, the first American journalist killed while covering the war in Ukraine.</desc>
+    <date>2025</date>
+    <category lang="en">Biographies</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l43o8/ODg6KjVKfnznIms7A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102123900 -0500" stop="20270102145600 -0500">
+    <title lang="en">Wuthering Heights</title>
+    <desc lang="en">From Warner Bros. Pictures and award-winning filmmaker Emerald Fennell comes "Wuthering Heights", starring Margot Robbie and Jacob Elordi.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Romance</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9Y4dE/NQ582lfaNBTO1s33w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102124400 -0500" stop="20270102131100 -0500">
+    <title lang="en">Bad Manners</title>
+    <desc lang="en">At a dinner party gone wrong, both Robert and Frances' relationships are tested. Frances makes a big effort at work.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/O2MvC/gb1lJFvIqMZw6xppw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102094600 -0800" stop="20270102101500 -0800">
+    <title lang="en">Losing It</title>
+    <desc lang="en">Frances and Robert try to establish new ground rules for the kids, and for their own dating behavior.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/dmbEZ/HVLJjlCXZAeP41COg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102100200 -0800" stop="20270102110700 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102100600 -0800" stop="20270102115100 -0800">
+    <title lang="en">Practical Magic</title>
+    <desc lang="en">For witches Sally and Gillian Owens, falling in love is the trickiest spell of all as the sisters struggle to break a centuries-old family curse in which any man who dares to love an Owens woman is doomed to an untimely death!</desc>
+    <date>1998</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102131100 -0500" stop="20270102134100 -0500">
+    <title lang="en">Away Games</title>
+    <desc lang="en">Robert and Frances are thrown together for a weekend as they chaperone Lila's away-game.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vOrkm/UekZV717Pi_6--XtQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102131100 -0500" stop="20270102141300 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102131100 -0500" stop="20270102141300 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102101200 -0800" stop="20270102111200 -0800">
+    <title lang="en">Killer Instincts</title>
+    <desc lang="en">Belinda brings Zion to Chloe’s expat party. Saxon confronts Tim about how strange he’s been acting. Gaitok and Mook have their first date.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102101500 -0800" stop="20270102104500 -0800">
+    <title lang="en">Going, Going...Gone</title>
+    <desc lang="en">Frances makes a connection with an art-world bigwig. Robert balks at starting a business with Jackie.</desc>
+    <date>2017</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xkp4V/Ip9eF7QXlGRa2ZEEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102134100 -0500" stop="20270102140900 -0500">
+    <title lang="en">Knock Knock</title>
+    <desc lang="en">As each of their relationships reach a moment of truth, Frances and Robert face the realities of post-divorce life.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/2trGN/pQ81KZd17w3NMHDpQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102104500 -0800" stop="20270102111700 -0800">
+    <title lang="en">Alone Again, Naturally</title>
+    <desc lang="en">Frances needs Robert's help. Diane falls off the wagon.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/soIjj/bL9X2X-hwUY_LCx7w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102140100 -0500" stop="20270102155500 -0500">
+    <title lang="en">The Golden Compass</title>
+    <desc lang="en">A young girl undertakes a perilous Arctic journey in this mystical adventure film based on the popular British book series.</desc>
+    <date>2007</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102140600 -0500" stop="20270102150600 -0500">
+    <title lang="en">Brooklyn</title>
+    <desc lang="en">At the Kings Theatre, the hosts take a deeper look at the infamous Scarsdale diet doctor murder, and then explore how a trail of red bees revealed a shocking discovery in the basement of a maraschino cherry warehouse in Red Hook.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_BzuO/4FBtQsdmQyksZ-ANw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102110700 -0800" stop="20270102114600 -0800">
+    <title lang="en">Episode 1</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_pDCF/w1EuJvPtBc8M5l3MQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102140900 -0500" stop="20270102143800 -0500">
+    <title lang="en">Lockjaw</title>
+    <desc lang="en">After a surprising diagnosis, Alex deals with Ruari’s graduation stunt, her ex’s decision to move to Canada, and a setup with an older man</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/hAWj-/tA0lGZU5YRzIHIwZg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102111200 -0800" stop="20270102123900 -0800">
+    <title lang="en">Amor Fati</title>
+    <desc lang="en">Laurie, Jaclyn, and Kate reckon with their friendship. Timothy comes up with a shocking plan for his family. Belinda considers a deal.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Satire</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20270102141300 -0500" stop="20270102151900 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102141300 -0500" stop="20270102151900 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102111600 -0800" stop="20270102114200 -0800">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102111600 -0800" stop="20270102114200 -0800">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102111700 -0800" stop="20270102114600 -0800">
+    <title lang="en">Charred</title>
+    <desc lang="en">Frances and Robert discover that their new lives are more complicated than anticipated.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_65pQ/H7rZHFsGxR_JBqkoA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102143800 -0500" stop="20270102150700 -0500">
+    <title lang="en">Wagon Burner</title>
+    <desc lang="en">Alex has a delicate meeting with the agency’s most lucrative author, tries to get Ruari to open up, and reconnects with Patrick.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DB_jf/6KUsadBaIxkjTuKRw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102114200 -0800" stop="20270102131100 -0800">
+    <title lang="en">Marc by Sofia</title>
+    <desc lang="en">An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.</desc>
+    <date>2025</date>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WbIzY/8cZL-z5lIyqKhykMg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102114200 -0800" stop="20270102131100 -0800">
+    <title lang="en">Marc by Sofia</title>
+    <desc lang="en">An intimate, unconventional portrait of Marc Jacobs, crafted by Sofia Coppola to capture the genius and singular universe of the iconic American designer.</desc>
+    <date>2025</date>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WbIzY/8cZL-z5lIyqKhykMg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102114600 -0800" stop="20270102121500 -0800">
+    <title lang="en">Miami</title>
+    <desc lang="en">Robert admits to pre-wedding jitters as Frances prepares for a weekend getaway with Henry.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EdsMc/PR6JRXWmryq9nnkng.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102114600 -0800" stop="20270102122300 -0800">
+    <title lang="en">Episode 2</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ylCah/nXn9HfIVuQsmw16DQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102115100 -0800" stop="20270102140100 -0800">
+    <title lang="en">Practical Magic 2</title>
+    <desc lang="en">PRACTICAL MAGIC 2 returns to a world steeped in moonlit mischief and powerful ancestral magic, as the Owens sisters must confront the dark curse that threatens to unravel their family once and for all.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Dramas</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xF7fP/tPQkW8dyFtqVQeWJA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102145600 -0500" stop="20270102165300 -0500">
+    <title lang="en">Materialists</title>
+    <desc lang="en">Dakota Johnson, Pedro Pascal, and Chris Evans take part in a love triangle in this romantic drama as a successful matchmaker, her perfect match... and her imperfect ex.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Dramas</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/dxqTU/lGsH5hGSSiVidPAKA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102150600 -0500" stop="20270102153000 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102150700 -0500" stop="20270102153600 -0500">
+    <title lang="en">Welcome to the Rat's Nest</title>
+    <desc lang="en">At the Frankfurt Book Fair, Alex tries to keep Ruari occupied while being bombarded by the viral success of Malcolm’s self-published novel.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/BhL8z/NRKNVJUbmdXmm7Hcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102121500 -0800" stop="20270102124400 -0800">
+    <title lang="en">Gaps &amp; Bunches</title>
+    <desc lang="en">Frances and Robert disagree on how to handle Tom's college application process.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/AXv6D/yatiNaJXwqXF4s5og.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102151900 -0500" stop="20270102172600 -0500">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102151900 -0500" stop="20270102172600 -0500">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102122300 -0800" stop="20270102140600 -0800">
+    <title lang="en">The Slightest Touch</title>
+    <desc lang="en">Born with a rare and devastating condition, Emma Fogarty sets out to complete the Dublin Marathon with her longtime friend Colin Farrell.</desc>
+    <date>2026</date>
+    <category lang="en">Biographies</category>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Health</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6oQOa/mCaikgqwyE6Oj0LIQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102153000 -0500" stop="20270102163200 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102153600 -0500" stop="20270102160500 -0500">
+    <title lang="en">Michael Man</title>
+    <desc lang="en">Sam gives Alex the unsavory task of getting Malcom back as a client. Later, Alex leans on Michael at a family dinner.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DWo9K/GPse4g2WlWzJVkNBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102123900 -0800" stop="20270102145600 -0800">
+    <title lang="en">Wuthering Heights</title>
+    <desc lang="en">From Warner Bros. Pictures and award-winning filmmaker Emerald Fennell comes "Wuthering Heights", starring Margot Robbie and Jacob Elordi.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Romance</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9Y4dE/NQ582lfaNBTO1s33w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102124400 -0800" stop="20270102131100 -0800">
+    <title lang="en">Bad Manners</title>
+    <desc lang="en">At a dinner party gone wrong, both Robert and Frances' relationships are tested. Frances makes a big effort at work.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/O2MvC/gb1lJFvIqMZw6xppw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102155500 -0500" stop="20270102175500 -0500">
+    <title lang="en">Greenland</title>
+    <desc lang="en">Gerard Butler stars as a man who embarks on a harrowing journey of survival with his family in this epic end-of-the-world thriller.</desc>
+    <date>2020</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102160500 -0500" stop="20270102163500 -0500">
+    <title lang="en">The Holiday</title>
+    <desc lang="en">In Ibiza for Sam and Frank's 10-year anniversary, Alex finds herself on a couples' holiday with her ex-husband Lorcan and ex-fling Patrick, both of their new girlfriends, and Ruari as her plus one.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/y9Y8t/5ruMVofaMJRw6GWHQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102131100 -0800" stop="20270102134100 -0800">
+    <title lang="en">Away Games</title>
+    <desc lang="en">Robert and Frances are thrown together for a weekend as they chaperone Lila's away-game.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vOrkm/UekZV717Pi_6--XtQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102131100 -0800" stop="20270102141300 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102131100 -0800" stop="20270102141300 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102163200 -0500" stop="20270102173700 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102163500 -0500" stop="20270102170500 -0500">
+    <title lang="en">Desperate Measures</title>
+    <desc lang="en">After getting asked out on a date, Alex tries to make sense of where things stand with Patrick. As Ruari starts his internship at the agency, Sam and Alex attempt to win back Malcolm before Grayson swoops in.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/izW2R/wJlRIUAz4r227khfg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102134100 -0800" stop="20270102140900 -0800">
+    <title lang="en">Knock Knock</title>
+    <desc lang="en">As each of their relationships reach a moment of truth, Frances and Robert face the realities of post-divorce life.</desc>
+    <date>2019</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/2trGN/pQ81KZd17w3NMHDpQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102165300 -0500" stop="20270102183100 -0500">
+    <title lang="en">You Were My First Boyfriend</title>
+    <desc lang="en">In this twist on the classic high school reunion movie, filmmaker Cecilia Aldarondo embarks on a fantastical quest to reconcile her tortured teen years, revisiting some of her most formative – and at times cringeworthy – experiences.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/PT29i/90mI0IuCcq_WBe-_w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102140100 -0800" stop="20270102155500 -0800">
+    <title lang="en">The Golden Compass</title>
+    <desc lang="en">A young girl undertakes a perilous Arctic journey in this mystical adventure film based on the popular British book series.</desc>
+    <date>2007</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102170500 -0500" stop="20270102173500 -0500">
+    <title lang="en">Last Night on Earth</title>
+    <desc lang="en">While Alex finally starts to feel like she has it all, Sam navigates new insecurities in her marriage.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fOVwb/l1NapU2kq_iFCM_nQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102140600 -0800" stop="20270102150600 -0800">
+    <title lang="en">Brooklyn</title>
+    <desc lang="en">At the Kings Theatre, the hosts take a deeper look at the infamous Scarsdale diet doctor murder, and then explore how a trail of red bees revealed a shocking discovery in the basement of a maraschino cherry warehouse in Red Hook.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_BzuO/4FBtQsdmQyksZ-ANw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102140900 -0800" stop="20270102143800 -0800">
+    <title lang="en">Lockjaw</title>
+    <desc lang="en">After a surprising diagnosis, Alex deals with Ruari’s graduation stunt, her ex’s decision to move to Canada, and a setup with an older man</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/hAWj-/tA0lGZU5YRzIHIwZg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102141300 -0800" stop="20270102151900 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102141300 -0800" stop="20270102151900 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102172600 -0500" stop="20270102175200 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102172600 -0500" stop="20270102175200 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102173500 -0500" stop="20270102200500 -0500">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102173700 -0500" stop="20270102193400 -0500">
+    <title lang="en">Wonka</title>
+    <desc lang="en">Experience the story of how the world's greatest inventor, magician, and chocolate-maker became the beloved Willy Wonka we know today.</desc>
+    <date>2023</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Musical</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102143800 -0800" stop="20270102150700 -0800">
+    <title lang="en">Wagon Burner</title>
+    <desc lang="en">Alex has a delicate meeting with the agency’s most lucrative author, tries to get Ruari to open up, and reconnects with Patrick.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DB_jf/6KUsadBaIxkjTuKRw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102175200 -0500" stop="20270102185400 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102175200 -0500" stop="20270102185400 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102175500 -0500" stop="20270102193400 -0500">
+    <title lang="en">Greenland 2: Migration</title>
+    <desc lang="en">In the aftermath of a comet strike that decimated most of the earth, this sequel follows the Garrity family as they are forced to leave the safety of their bunker in Greenland to traverse a shattered world in search of a new home.</desc>
+    <date>2026</date>
+    <category lang="en">Action</category>
+    <category lang="en">High Octane Thrillers</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DbhZW/D5RZu7qbyoPFgfDYQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102145600 -0800" stop="20270102165300 -0800">
+    <title lang="en">Materialists</title>
+    <desc lang="en">Dakota Johnson, Pedro Pascal, and Chris Evans take part in a love triangle in this romantic drama as a successful matchmaker, her perfect match... and her imperfect ex.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Dramas</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/dxqTU/lGsH5hGSSiVidPAKA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102150600 -0800" stop="20270102153000 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102150700 -0800" stop="20270102153600 -0800">
+    <title lang="en">Welcome to the Rat's Nest</title>
+    <desc lang="en">At the Frankfurt Book Fair, Alex tries to keep Ruari occupied while being bombarded by the viral success of Malcolm’s self-published novel.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/BhL8z/NRKNVJUbmdXmm7Hcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102151900 -0800" stop="20270102172600 -0800">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20270102151900 -0800" stop="20270102172600 -0800">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102153000 -0800" stop="20270102163200 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102183100 -0500" stop="20270102202100 -0500">
+    <title lang="en">Love, Simon</title>
+    <desc lang="en">Simon Spier is an average American teen leading a perfectly "normal" life, except that he's gay and hasn't told anyone. How he deals with his sexual identity and comes out to his family and friends is the focus of this charming coming-of-age tale.</desc>
+    <date>2018</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102153600 -0800" stop="20270102160500 -0800">
+    <title lang="en">Michael Man</title>
+    <desc lang="en">Sam gives Alex the unsavory task of getting Malcom back as a client. Later, Alex leans on Michael at a family dinner.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DWo9K/GPse4g2WlWzJVkNBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102185400 -0500" stop="20270102200000 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102185400 -0500" stop="20270102200000 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102155500 -0800" stop="20270102175500 -0800">
+    <title lang="en">Greenland</title>
+    <desc lang="en">Gerard Butler stars as a man who embarks on a harrowing journey of survival with his family in this epic end-of-the-world thriller.</desc>
+    <date>2020</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102160500 -0800" stop="20270102163500 -0800">
+    <title lang="en">The Holiday</title>
+    <desc lang="en">In Ibiza for Sam and Frank's 10-year anniversary, Alex finds herself on a couples' holiday with her ex-husband Lorcan and ex-fling Patrick, both of their new girlfriends, and Ruari as her plus one.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/y9Y8t/5ruMVofaMJRw6GWHQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102163200 -0800" stop="20270102173700 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102193400 -0500" stop="20270102215600 -0500">
+    <title lang="en">Wonder Woman</title>
+    <desc lang="en">Born of the gods, sworn to protect mankind: she is Wonder Woman! When the immortal Amazonian warrior rescues an American pilot during World War I, she comes to realize her destiny lies in stopping the war -- by defeating the evil god who is behind it.</desc>
+    <date>2017</date>
+    <category lang="en">Action</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102193400 -0500" stop="20270102212900 -0500">
+    <title lang="en">Charlie and the Chocolate Factory</title>
+    <desc lang="en">Johnny Depp stars as quirky candyman Willy Wonka in director Tim Burton's eye-popping adaptation of Roald Dahl's classic children's tale.</desc>
+    <date>2005</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102163500 -0800" stop="20270102170500 -0800">
+    <title lang="en">Desperate Measures</title>
+    <desc lang="en">After getting asked out on a date, Alex tries to make sense of where things stand with Patrick. As Ruari starts his internship at the agency, Sam and Alex attempt to win back Malcolm before Grayson swoops in.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/izW2R/wJlRIUAz4r227khfg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102165300 -0800" stop="20270102183100 -0800">
+    <title lang="en">You Were My First Boyfriend</title>
+    <desc lang="en">In this twist on the classic high school reunion movie, filmmaker Cecilia Aldarondo embarks on a fantastical quest to reconcile her tortured teen years, revisiting some of her most formative – and at times cringeworthy – experiences.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Biographies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/PT29i/90mI0IuCcq_WBe-_w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102200000 -0500" stop="20270102215500 -0500">
+    <title lang="en">The Maze Runner</title>
+    <desc lang="en">A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape with a group of other boys who are also trapped.</desc>
+    <date>2014</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102200000 -0500" stop="20270102215500 -0500">
+    <title lang="en">The Maze Runner</title>
+    <desc lang="en">A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape with a group of other boys who are also trapped.</desc>
+    <date>2014</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102200500 -0500" stop="20270102215000 -0500">
+    <title lang="en">Practical Magic</title>
+    <desc lang="en">For witches Sally and Gillian Owens, falling in love is the trickiest spell of all as the sisters struggle to break a centuries-old family curse in which any man who dares to love an Owens woman is doomed to an untimely death!</desc>
+    <date>1998</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102170500 -0800" stop="20270102173500 -0800">
+    <title lang="en">Last Night on Earth</title>
+    <desc lang="en">While Alex finally starts to feel like she has it all, Sam navigates new insecurities in her marriage.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fOVwb/l1NapU2kq_iFCM_nQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102202100 -0500" stop="20270102212300 -0500">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102172600 -0800" stop="20270102175200 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102172600 -0800" stop="20270102175200 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102173500 -0800" stop="20270102200500 -0800">
+    <title lang="en">Marty Supreme</title>
+    <desc lang="en">Timothée Chalamet is Marty Mauser: an eccentric dreamer navigating ping pong, scams, and forbidden romance in 1950s New York.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports Stars &amp; Stories</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/yf80L/BhmK88HB_vfNVMIXg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102173700 -0800" stop="20270102193400 -0800">
+    <title lang="en">Wonka</title>
+    <desc lang="en">Experience the story of how the world's greatest inventor, magician, and chocolate-maker became the beloved Willy Wonka we know today.</desc>
+    <date>2023</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Musical</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102175200 -0800" stop="20270102185400 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102175200 -0800" stop="20270102185400 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102175500 -0800" stop="20270102193400 -0800">
+    <title lang="en">Greenland 2: Migration</title>
+    <desc lang="en">In the aftermath of a comet strike that decimated most of the earth, this sequel follows the Garrity family as they are forced to leave the safety of their bunker in Greenland to traverse a shattered world in search of a new home.</desc>
+    <date>2026</date>
+    <category lang="en">Action</category>
+    <category lang="en">High Octane Thrillers</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DbhZW/D5RZu7qbyoPFgfDYQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102212300 -0500" stop="20270102223000 -0500">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102212900 -0500" stop="20270102215400 -0500">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102183100 -0800" stop="20270102202100 -0800">
+    <title lang="en">Love, Simon</title>
+    <desc lang="en">Simon Spier is an average American teen leading a perfectly "normal" life, except that he's gay and hasn't told anyone. How he deals with his sexual identity and comes out to his family and friends is the focus of this charming coming-of-age tale.</desc>
+    <date>2018</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102215000 -0500" stop="20270102233200 -0500">
+    <title lang="en">Blockers</title>
+    <desc lang="en">When they discover their daughters have made a pact to have sex on prom night, three overprotective parents go to extremes to put a stop to the shenanigans.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102185400 -0800" stop="20270102200000 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20270102185400 -0800" stop="20270102200000 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102215400 -0500" stop="20270102234700 -0500">
+    <title lang="en">When a Witness Recants</title>
+    <desc lang="en">From Dawn Porter and Ta-Nehisi Coates, this documentary explores the enduring toll of America's longest wrongful conviction case.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fvNPd/3_nk60SR0HltMRFUw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20270102215500 -0500" stop="20270103000900 -0500">
+    <title lang="en">Maze Runner: The Scorch Trials</title>
+    <desc lang="en">The second installment in the "Maze Runner" franchise finds Thomas and his fellow Gladers venturing out into a post-apocalyptic wasteland while searching for clues about the sinister organization that had trapped them.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20270102215500 -0500" stop="20270103000900 -0500">
+    <title lang="en">Maze Runner: The Scorch Trials</title>
+    <desc lang="en">The second installment in the "Maze Runner" franchise finds Thomas and his fellow Gladers venturing out into a post-apocalyptic wasteland while searching for clues about the sinister organization that had trapped them.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20270102215600 -0500" stop="20270103002800 -0500">
+    <title lang="en">Wonder Woman 1984</title>
+    <desc lang="en">This new chapter in the Wonder Woman story finds Diana Prince living quietly among mortals in the vibrant, sleek 1980s until a threat to the world forces her to step into the spotlight and use her wisdom, strength, and courage to save mankind.</desc>
+    <date>2020</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Period Piece</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102223000 -0500" stop="20270102230900 -0500">
+    <title lang="en">Episode 1</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_pDCF/w1EuJvPtBc8M5l3MQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102193400 -0800" stop="20270102215600 -0800">
+    <title lang="en">Wonder Woman</title>
+    <desc lang="en">Born of the gods, sworn to protect mankind: she is Wonder Woman! When the immortal Amazonian warrior rescues an American pilot during World War I, she comes to realize her destiny lies in stopping the war -- by defeating the evil god who is behind it.</desc>
+    <date>2017</date>
+    <category lang="en">Action</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102193400 -0800" stop="20270102212900 -0800">
+    <title lang="en">Charlie and the Chocolate Factory</title>
+    <desc lang="en">Johnny Depp stars as quirky candyman Willy Wonka in director Tim Burton's eye-popping adaptation of Roald Dahl's classic children's tale.</desc>
+    <date>2005</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102200000 -0800" stop="20270102215500 -0800">
+    <title lang="en">The Maze Runner</title>
+    <desc lang="en">A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape with a group of other boys who are also trapped.</desc>
+    <date>2014</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20270102200000 -0800" stop="20270102215500 -0800">
+    <title lang="en">The Maze Runner</title>
+    <desc lang="en">A teen with no memory of the outside world awakens in a gigantic maze guarded by deadly creatures, and plots a daring escape with a group of other boys who are also trapped.</desc>
+    <date>2014</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102200500 -0800" stop="20270102215000 -0800">
+    <title lang="en">Practical Magic</title>
+    <desc lang="en">For witches Sally and Gillian Owens, falling in love is the trickiest spell of all as the sisters struggle to break a centuries-old family curse in which any man who dares to love an Owens woman is doomed to an untimely death!</desc>
+    <date>1998</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Cult Classic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102230900 -0500" stop="20270102235000 -0500">
+    <title lang="en">Episode 2</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ylCah/nXn9HfIVuQsmw16DQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102202100 -0800" stop="20270102212300 -0800">
+    <title lang="en">The Boy Who Lived</title>
+    <desc lang="en">Amid magical celebrations that "You-Know-Who" is dead, baby orphan Harry is placed with his relatives, the Dursleys. Ten years later, Uncle Vernon goes to great lengths to prevent Harry from receiving a mysterious letter.</desc>
+    <date>2026</date>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3f1op/jmfP4gAVIvp-Gl23w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20270102233200 -0500" stop="20270103013200 -0500">
+    <title lang="en">Deadpool 2</title>
+    <desc lang="en">Wisecracking antihero Deadpool must join forces with a motley collection of mutants in order to save a rebellious teenage mutant from the grip of a powerful enemy: a genetically enhanced super-soldier from the future known as Cable.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20270102234700 -0500" stop="20270103001100 -0500">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20270102235000 -0500" stop="20270103015700 -0500">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102212300 -0800" stop="20270102223000 -0800">
+    <title lang="en">The Sorting Hat</title>
+    <desc lang="en">After a visit with Hagrid to Diagon Alley, Harry makes fast friends with Ron aboard the Hogwarts Express, while Hermione helps Neville.</desc>
+    <date>2026</date>
+    <category lang="en">Magic</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mijcc/TG9LTyNwk-pbU-bVA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102212900 -0800" stop="20270102215400 -0800">
+    <title lang="en">They're Here</title>
+    <desc lang="en">This gripping documentary short captures community resistance to ICE on the streets of Minneapolis during "Operation Metro Surge."</desc>
+    <date>2026</date>
+    <category lang="en">Change Makers</category>
+    <category lang="en">Politics &amp; Politicians</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/3Jrty/y3DTPACDDbu-Hh0hw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102215000 -0800" stop="20270102233200 -0800">
+    <title lang="en">Blockers</title>
+    <desc lang="en">When they discover their daughters have made a pact to have sex on prom night, three overprotective parents go to extremes to put a stop to the shenanigans.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102215400 -0800" stop="20270102234700 -0800">
+    <title lang="en">When a Witness Recants</title>
+    <desc lang="en">From Dawn Porter and Ta-Nehisi Coates, this documentary explores the enduring toll of America's longest wrongful conviction case.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fvNPd/3_nk60SR0HltMRFUw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20270102215500 -0800" stop="20270103000900 -0800">
+    <title lang="en">Maze Runner: The Scorch Trials</title>
+    <desc lang="en">The second installment in the "Maze Runner" franchise finds Thomas and his fellow Gladers venturing out into a post-apocalyptic wasteland while searching for clues about the sinister organization that had trapped them.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20270102215500 -0800" stop="20270103000900 -0800">
+    <title lang="en">Maze Runner: The Scorch Trials</title>
+    <desc lang="en">The second installment in the "Maze Runner" franchise finds Thomas and his fellow Gladers venturing out into a post-apocalyptic wasteland while searching for clues about the sinister organization that had trapped them.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20270102215600 -0800" stop="20270103002800 -0800">
+    <title lang="en">Wonder Woman 1984</title>
+    <desc lang="en">This new chapter in the Wonder Woman story finds Diana Prince living quietly among mortals in the vibrant, sleek 1980s until a threat to the world forces her to step into the spotlight and use her wisdom, strength, and courage to save mankind.</desc>
+    <date>2020</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Period Piece</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102223000 -0800" stop="20270102230900 -0800">
+    <title lang="en">Episode 1</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_pDCF/w1EuJvPtBc8M5l3MQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102230900 -0800" stop="20270102235000 -0800">
+    <title lang="en">Episode 2</title>
+    <desc lang="en">An 8-episode documentary series giving fans an exclusive look behind the scenes at the making of the HBO Original series Harry Potter and the Philosopher's Stone, showcasing the scale, craftsmanship, and complexity required to bring each episode to life.</desc>
+    <date>2026</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ylCah/nXn9HfIVuQsmw16DQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20270102233200 -0800" stop="20270103013200 -0800">
+    <title lang="en">Deadpool 2</title>
+    <desc lang="en">Wisecracking antihero Deadpool must join forces with a motley collection of mutants in order to save a rebellious teenage mutant from the grip of a powerful enemy: a genetically enhanced super-soldier from the future known as Cable.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20270102234700 -0800" stop="20270103001100 -0800">
+    <title lang="en">Jetski</title>
+    <desc lang="en">When his jet ski runs out of gas, a young Miami firefighter finds himself lost in the Everglades. Stranded and hopeless, the once care-free partier prays for a miracle… which comes in the unlikely form of a telepathic dolphin.</desc>
+    <date>2027</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/_2Sa8/MujiJSpsWU5JdacrQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20270102235000 -0800" stop="20270103015700 -0800">
+    <title lang="en">The Karate Kid</title>
+    <desc lang="en">A teenager learns about life, friendship, and courage under the guidance of a martial-arts master.</desc>
+    <date>1984</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+</tv>
