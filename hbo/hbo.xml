@@ -1,0 +1,2563 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="hbo">
+  <channel id="hbo-east">
+    <display-name lang="en">HBO East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-east">
+    <display-name lang="en">HBO2 East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-east">
+    <display-name lang="en">HBO Signature East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-east">
+    <display-name lang="en">HBO Comedy East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-east">
+    <display-name lang="en">HBO Zone East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-east">
+    <display-name lang="en">HBO Latino East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-west">
+    <display-name lang="en">HBO West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-west">
+    <display-name lang="en">HBO2 West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-west">
+    <display-name lang="en">HBO Signature West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-west">
+    <display-name lang="en">HBO Comedy West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-west">
+    <display-name lang="en">HBO Zone West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-west">
+    <display-name lang="en">HBO Latino West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <programme channel="hbo2-east" start="20261211001000 -0500" stop="20261211011200 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211001100 -0500" stop="20261211014200 -0500">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211004700 -0500" stop="20261211014300 -0500">
+    <title lang="en">The Cost</title>
+    <desc lang="en">With Wallace in custody, McNulty and Daniels must figure out what to do with him in the time before he testifies.</desc>
+    <date>2002</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9dUIe/9FconaCtqRMkikbtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211005500 -0500" stop="20261211015500 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211005500 -0500" stop="20261211015500 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211011200 -0500" stop="20261211030500 -0500">
+    <title lang="en">When a Witness Recants</title>
+    <desc lang="en">From Dawn Porter and Ta-Nehisi Coates, this documentary explores the enduring toll of America's longest wrongful conviction case.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fvNPd/3_nk60SR0HltMRFUw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211014200 -0500" stop="20261211031900 -0500">
+    <title lang="en">Despicable Me</title>
+    <desc lang="en">Vying to be the "World's Greatest Villain," Gru and his crew of hilarious minions plot the crime of the century: steal the moon! Using three adorable orphans, Gru sets his plan in motion only to run into a roadblock -- his heart.</desc>
+    <date>2010</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211014300 -0500" stop="20261211024000 -0500">
+    <title lang="en">The Hunt</title>
+    <desc lang="en">Burrell orders Daniels to hit dealers for results that will impress the media. Meanwhile, Greggs is in the ICU.</desc>
+    <date>2002</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/b3rM9/rG4WqqC1gtSZ-RN8A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211015500 -0500" stop="20261211021800 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211015500 -0500" stop="20261211021800 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211020900 -0500" stop="20261211040600 -0500">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211021800 -0500" stop="20261211031900 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211021800 -0500" stop="20261211031900 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211024000 -0500" stop="20261211033700 -0500">
+    <title lang="en">Cleaning Up</title>
+    <desc lang="en">With the detail's future hanging in the balance, Daniels faces off against Burrell and his political allies.</desc>
+    <date>2002</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/JHmsL/kw6q3fqGfeo31Zo9A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211030500 -0500" stop="20261211033900 -0500">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211001000 -0800" stop="20261211011200 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211001100 -0800" stop="20261211014200 -0800">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211031900 -0500" stop="20261211034800 -0500">
+    <title lang="en">How To Make Small Talk</title>
+    <desc lang="en">Series Premiere. John Wilson reflects on the delicate balancing act of making -- and safely redirecting -- casual conversation.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211031900 -0500" stop="20261211051000 -0500">
+    <title lang="en">Supergirl</title>
+    <desc lang="en">Headstrong, worldly-wise, and often reckless, Supergirl, cousin of Superman, undertakes an interstellar journey to save her dog Krypto from a ruthless adversary, all while exuding a brand of heroism all her own — truthful, relatable, and on her own terms.</desc>
+    <date>2026</date>
+    <category lang="en">Superheroes</category>
+    <category lang="en">Action</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/J_a19/9XZzWvLEP_KicsiVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211031900 -0500" stop="20261211051000 -0500">
+    <title lang="en">Supergirl</title>
+    <desc lang="en">Headstrong, worldly-wise, and often reckless, Supergirl, cousin of Superman, undertakes an interstellar journey to save her dog Krypto from a ruthless adversary, all while exuding a brand of heroism all her own — truthful, relatable, and on her own terms.</desc>
+    <date>2026</date>
+    <category lang="en">Superheroes</category>
+    <category lang="en">Action</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/J_a19/9XZzWvLEP_KicsiVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211033700 -0500" stop="20261211044300 -0500">
+    <title lang="en">Sentencing</title>
+    <desc lang="en">Daniels and McNulty turn to a higher authority to crack the case.</desc>
+    <date>2002</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Wxwau/_Ta5GJGfxam1Ag7IA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211033900 -0500" stop="20261211044100 -0500">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211004700 -0800" stop="20261211014300 -0800">
+    <title lang="en">The Cost</title>
+    <desc lang="en">With Wallace in custody, McNulty and Daniels must figure out what to do with him in the time before he testifies.</desc>
+    <date>2002</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9dUIe/9FconaCtqRMkikbtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211034800 -0500" stop="20261211041600 -0500">
+    <title lang="en">How To Put Up Scaffolding</title>
+    <desc lang="en">John Wilson offers a unique history of New York's hideous yet sprawling network of overhead "protection" otherwise known as scaffolding.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211005500 -0800" stop="20261211015500 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211005500 -0800" stop="20261211015500 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211040600 -0500" stop="20261211054700 -0500">
+    <title lang="en">Lurker</title>
+    <desc lang="en">When a twenty-something retail clerk encounters a rising pop star, he takes the opportunity to edge his way into the in-crowd. But as the line between friend and fan blurs beyond recognition, access and proximity become a matter of life and death.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zROoC/FCyhg4-lQjzxPUTxQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211011200 -0800" stop="20261211030500 -0800">
+    <title lang="en">When a Witness Recants</title>
+    <desc lang="en">From Dawn Porter and Ta-Nehisi Coates, this documentary explores the enduring toll of America's longest wrongful conviction case.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fvNPd/3_nk60SR0HltMRFUw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211041600 -0500" stop="20261211044200 -0500">
+    <title lang="en">How To Improve Your Memory</title>
+    <desc lang="en">John Wilson taps into his "Memory Palace" for an unforgettable exploration into our ability -- or inability -- to remember things.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211044100 -0500" stop="20261211054400 -0500">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211044200 -0500" stop="20261211050800 -0500">
+    <title lang="en">How To Cover Your Furniture</title>
+    <desc lang="en">While trying to live with his furniture-destroying cat, John Wilson explores the challenges of keeping an object in pristine condition.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211014200 -0800" stop="20261211031900 -0800">
+    <title lang="en">Despicable Me</title>
+    <desc lang="en">Vying to be the "World's Greatest Villain," Gru and his crew of hilarious minions plot the crime of the century: steal the moon! Using three adorable orphans, Gru sets his plan in motion only to run into a roadblock -- his heart.</desc>
+    <date>2010</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211044300 -0500" stop="20261211054200 -0500">
+    <title lang="en">Ebb Tide</title>
+    <desc lang="en">Det. Jimmy McNulty--exiled to police-boat duty--makes a shocking discovery in the Baltimore harbor.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/iF5i7/71ivoIgZwLSYFWqVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211014300 -0800" stop="20261211024000 -0800">
+    <title lang="en">The Hunt</title>
+    <desc lang="en">Burrell orders Daniels to hit dealers for results that will impress the media. Meanwhile, Greggs is in the ICU.</desc>
+    <date>2002</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/b3rM9/rG4WqqC1gtSZ-RN8A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211015500 -0800" stop="20261211021800 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211015500 -0800" stop="20261211021800 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211050800 -0500" stop="20261211053300 -0500">
+    <title lang="en">How To Split the Check</title>
+    <desc lang="en">John Wilson attempts to make sense of the intricacies -- and fairness practices -- behind the complex art of splitting the check.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211020900 -0800" stop="20261211040600 -0800">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211051000 -0500" stop="20261211070900 -0500">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211051000 -0500" stop="20261211070900 -0500">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211021800 -0800" stop="20261211031900 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211021800 -0800" stop="20261211031900 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211053300 -0500" stop="20261211060500 -0500">
+    <title lang="en">How To Cook the Perfect Risotto</title>
+    <desc lang="en">To thank his elderly landlord for all the times she has cooked and cleaned, John attempts to make her favorite dish.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211024000 -0800" stop="20261211033700 -0800">
+    <title lang="en">Cleaning Up</title>
+    <desc lang="en">With the detail's future hanging in the balance, Daniels faces off against Burrell and his political allies.</desc>
+    <date>2002</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/JHmsL/kw6q3fqGfeo31Zo9A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211054200 -0500" stop="20261211064300 -0500">
+    <title lang="en">Collateral Damage</title>
+    <desc lang="en">Major Valchek gets back at Sobotka for the church gift fiasco, and a feud begins.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/16k-9/eshk36y5UggMeFzug.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211054400 -0500" stop="20261211072900 -0500">
+    <title lang="en">Skyscraper</title>
+    <desc lang="en">Whatever you do, don't look down. With his family trapped inside the tallest skyscraper in the world while a fire rages below them, security consultant Will Sawyer (Dwayne Johnson) must attempt a death-defying rescue.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211054700 -0500" stop="20261211073200 -0500">
+    <title lang="en">The Moment</title>
+    <desc lang="en">As her arena tour debut looms, a pop star (Charli xcx) finds herself caught inside the afterglow of a breakout summer in this sly backstage satire about ambition, excess, and the mounting pressure of what it costs to stay on top.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LYVDF/mhbPKRT8b5WSh9Rcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211060500 -0500" stop="20261211063400 -0500">
+    <title lang="en">How To Invest in Real Estate</title>
+    <desc lang="en">After renting the same apartment for years, John contemplates an unexpected opportunity to become a homeowner.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lWiH-/trHAYEgMKusHhEeow.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211030500 -0800" stop="20261211033900 -0800">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211031900 -0800" stop="20261211034800 -0800">
+    <title lang="en">How To Make Small Talk</title>
+    <desc lang="en">Series Premiere. John Wilson reflects on the delicate balancing act of making -- and safely redirecting -- casual conversation.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211031900 -0800" stop="20261211051000 -0800">
+    <title lang="en">Supergirl</title>
+    <desc lang="en">Headstrong, worldly-wise, and often reckless, Supergirl, cousin of Superman, undertakes an interstellar journey to save her dog Krypto from a ruthless adversary, all while exuding a brand of heroism all her own — truthful, relatable, and on her own terms.</desc>
+    <date>2026</date>
+    <category lang="en">Superheroes</category>
+    <category lang="en">Action</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/J_a19/9XZzWvLEP_KicsiVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211031900 -0800" stop="20261211051000 -0800">
+    <title lang="en">Supergirl</title>
+    <desc lang="en">Headstrong, worldly-wise, and often reckless, Supergirl, cousin of Superman, undertakes an interstellar journey to save her dog Krypto from a ruthless adversary, all while exuding a brand of heroism all her own — truthful, relatable, and on her own terms.</desc>
+    <date>2026</date>
+    <category lang="en">Superheroes</category>
+    <category lang="en">Action</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/J_a19/9XZzWvLEP_KicsiVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211063400 -0500" stop="20261211070200 -0500">
+    <title lang="en">How To Appreciate Wine</title>
+    <desc lang="en">When confronted by the overwhelming and mysterious world of wine, John attempts to master his senses and make informed choices.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/BFxHl/5TT6rW8pi0HwvAoyg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211033700 -0800" stop="20261211044300 -0800">
+    <title lang="en">Sentencing</title>
+    <desc lang="en">Daniels and McNulty turn to a higher authority to crack the case.</desc>
+    <date>2002</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Wxwau/_Ta5GJGfxam1Ag7IA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211033900 -0800" stop="20261211044100 -0800">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211064300 -0500" stop="20261211074200 -0500">
+    <title lang="en">Hot Shots</title>
+    <desc lang="en">Bunk and Freamon chase their crime scene, a container ship, to Philly.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Wag1G/R9zzSI0Lhn6UfMjrw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211034800 -0800" stop="20261211041600 -0800">
+    <title lang="en">How To Put Up Scaffolding</title>
+    <desc lang="en">John Wilson offers a unique history of New York's hideous yet sprawling network of overhead "protection" otherwise known as scaffolding.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211070200 -0500" stop="20261211073000 -0500">
+    <title lang="en">How To Find a Spot</title>
+    <desc lang="en">John reflects on the competitive and complex process of parking in NYC, where the possibilities opened by having a car come with a catch.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EsHIT/eNtuftShsMHNxV_ug.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211040600 -0800" stop="20261211054700 -0800">
+    <title lang="en">Lurker</title>
+    <desc lang="en">When a twenty-something retail clerk encounters a rising pop star, he takes the opportunity to edge his way into the in-crowd. But as the line between friend and fan blurs beyond recognition, access and proximity become a matter of life and death.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zROoC/FCyhg4-lQjzxPUTxQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211070900 -0500" stop="20261211081100 -0500">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211070900 -0500" stop="20261211081100 -0500">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211041600 -0800" stop="20261211044200 -0800">
+    <title lang="en">How To Improve Your Memory</title>
+    <desc lang="en">John Wilson taps into his "Memory Palace" for an unforgettable exploration into our ability -- or inability -- to remember things.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211072900 -0500" stop="20261211090600 -0500">
+    <title lang="en">Smallfoot</title>
+    <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed -- a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in his community's good graces.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211073000 -0500" stop="20261211075900 -0500">
+    <title lang="en">How To Throw Out Your Batteries</title>
+    <desc lang="en">Seeking a solution to the universal conundrum of battery disposal, John ponders the value of things we hold onto -- and what we throw away.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WRmW2/8aD_kZrlVfbAToFZQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211073200 -0500" stop="20261211084600 -0500">
+    <title lang="en">Shouting Fire: Stories From The Edge of Free Speech</title>
+    <desc lang="en">This documentary explores the social and political trends that have shaped our attitudes about free speech.</desc>
+    <date>2009</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211044100 -0800" stop="20261211054400 -0800">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211044200 -0800" stop="20261211050800 -0800">
+    <title lang="en">How To Cover Your Furniture</title>
+    <desc lang="en">While trying to live with his furniture-destroying cat, John Wilson explores the challenges of keeping an object in pristine condition.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211074200 -0500" stop="20261211084100 -0500">
+    <title lang="en">Hard Cases</title>
+    <desc lang="en">Sobotka reprimands his nephew Nick for stealing the cameras and orders him to bring the cargo back.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cYW42/LdVpiyqTDacU-oASQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211044300 -0800" stop="20261211054200 -0800">
+    <title lang="en">Ebb Tide</title>
+    <desc lang="en">Det. Jimmy McNulty--exiled to police-boat duty--makes a shocking discovery in the Baltimore harbor.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/iF5i7/71ivoIgZwLSYFWqVQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211075900 -0500" stop="20261211082800 -0500">
+    <title lang="en">How To Remember Your Dreams</title>
+    <desc lang="en">After years of rooting his life in non-fiction, John drifts from the world of rational thought in hopes of finally remembering his dreams.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/rK4pW/aJJlUiumULgKLJ6Xw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211050800 -0800" stop="20261211053300 -0800">
+    <title lang="en">How To Split the Check</title>
+    <desc lang="en">John Wilson attempts to make sense of the intricacies -- and fairness practices -- behind the complex art of splitting the check.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211051000 -0800" stop="20261211070900 -0800">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211051000 -0800" stop="20261211070900 -0800">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211081100 -0500" stop="20261211091500 -0500">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211081100 -0500" stop="20261211091500 -0500">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211082800 -0500" stop="20261211085700 -0500">
+    <title lang="en">How To Be Spontaneous</title>
+    <desc lang="en">Though determined to let fate be his guide, John's attempt at spontaneity doesn't go as planned.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/4B5EQ/8QL_FSeb2c8cO0nEQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211053300 -0800" stop="20261211060500 -0800">
+    <title lang="en">How To Cook the Perfect Risotto</title>
+    <desc lang="en">To thank his elderly landlord for all the times she has cooked and cleaned, John attempts to make her favorite dish.</desc>
+    <date>2020</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211084100 -0500" stop="20261211093900 -0500">
+    <title lang="en">Undertow</title>
+    <desc lang="en">Ziggy loses his prized Camaro to drug dealers who aren't buying his alibis about not paying up.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gFQWF/VQEtoNaQITYwtxCRA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211054200 -0800" stop="20261211064300 -0800">
+    <title lang="en">Collateral Damage</title>
+    <desc lang="en">Major Valchek gets back at Sobotka for the church gift fiasco, and a feud begins.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/16k-9/eshk36y5UggMeFzug.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211054400 -0800" stop="20261211072900 -0800">
+    <title lang="en">Skyscraper</title>
+    <desc lang="en">Whatever you do, don't look down. With his family trapped inside the tallest skyscraper in the world while a fire rages below them, security consultant Will Sawyer (Dwayne Johnson) must attempt a death-defying rescue.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211084600 -0500" stop="20261211102000 -0500">
+    <title lang="en">Wild Wild Space</title>
+    <desc lang="en">This documentary follows three rocket and satellite companies – Astra Space, Rocket Lab, and Planet Labs – and their idiosyncratic founders' quests to conquer the burgeoning space industry.</desc>
+    <date>2024</date>
+    <category lang="en">Documentary</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211054700 -0800" stop="20261211073200 -0800">
+    <title lang="en">The Moment</title>
+    <desc lang="en">As her arena tour debut looms, a pop star (Charli xcx) finds herself caught inside the afterglow of a breakout summer in this sly backstage satire about ambition, excess, and the mounting pressure of what it costs to stay on top.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LYVDF/mhbPKRT8b5WSh9Rcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211085700 -0500" stop="20261211092600 -0500">
+    <title lang="en">How to Find a Public Restroom</title>
+    <desc lang="en">As the availability of public restrooms dwindles in NYC, John tries to find clever ways to relieve himself.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/HrTU9/cF3O9FHxIE1TmngGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211060500 -0800" stop="20261211063400 -0800">
+    <title lang="en">How To Invest in Real Estate</title>
+    <desc lang="en">After renting the same apartment for years, John contemplates an unexpected opportunity to become a homeowner.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lWiH-/trHAYEgMKusHhEeow.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211090600 -0500" stop="20261211105700 -0500">
+    <title lang="en">The Magic Faraway Tree</title>
+    <desc lang="en">This family tale follows Polly and Tim and their children Beth, Joe and Fran – a modern family who are forced to relocate to the remote English countryside, where they discover a magical tree and its extraordinary and eccentric residents.</desc>
+    <date>2026</date>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Epic Quests</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/-PAbp/nrYvgG3u-pXaUDAog.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211091500 -0500" stop="20261211094900 -0500">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211091500 -0500" stop="20261211094900 -0500">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211092600 -0500" stop="20261211095500 -0500">
+    <title lang="en">How to Clean Your Ears</title>
+    <desc lang="en">After having his ears properly cleaned, John wonders if better hearing is what he actually wants.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/sG_9t/ORVAF3CULIbDQ5cKw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211063400 -0800" stop="20261211070200 -0800">
+    <title lang="en">How To Appreciate Wine</title>
+    <desc lang="en">When confronted by the overwhelming and mysterious world of wine, John attempts to master his senses and make informed choices.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/BFxHl/5TT6rW8pi0HwvAoyg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211093900 -0500" stop="20261211103800 -0500">
+    <title lang="en">All Prologue</title>
+    <desc lang="en">Trying to let go of police work and return to his marriage, McNulty gives up on identifying his Jane Doe.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/r0vPh/vq5KMd6fHuuOE9FIw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211064300 -0800" stop="20261211074200 -0800">
+    <title lang="en">Hot Shots</title>
+    <desc lang="en">Bunk and Freamon chase their crime scene, a container ship, to Philly.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Wag1G/R9zzSI0Lhn6UfMjrw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211094900 -0500" stop="20261211104500 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211094900 -0500" stop="20261211104500 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211095500 -0500" stop="20261211102400 -0500">
+    <title lang="en">How to Work Out</title>
+    <desc lang="en">John starts working out and tracks the pros and cons of big.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/587yO/DZYZp4c3Cxmv0djQg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211070200 -0800" stop="20261211073000 -0800">
+    <title lang="en">How To Find a Spot</title>
+    <desc lang="en">John reflects on the competitive and complex process of parking in NYC, where the possibilities opened by having a car come with a catch.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EsHIT/eNtuftShsMHNxV_ug.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211070900 -0800" stop="20261211081100 -0800">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211070900 -0800" stop="20261211081100 -0800">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211102000 -0500" stop="20261211120200 -0500">
+    <title lang="en">The Apollo</title>
+    <desc lang="en">The unique history and legacy of New York City's landmark Apollo Theater is explored in this documentary.</desc>
+    <date>2019</date>
+    <category lang="en">History &amp; Civilizations</category>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/QrT6U/RBofKIBPWDPaqJICg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211102400 -0500" stop="20261211105300 -0500">
+    <title lang="en">How to Watch the Game</title>
+    <desc lang="en">John’s discovery of the deeply-embedded rituals and bonding in sports leads to a greater appreciation of the game.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/knN0c/Ksdj5PJaqth_OpUcg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211072900 -0800" stop="20261211090600 -0800">
+    <title lang="en">Smallfoot</title>
+    <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed -- a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in his community's good graces.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211073000 -0800" stop="20261211075900 -0800">
+    <title lang="en">How To Throw Out Your Batteries</title>
+    <desc lang="en">Seeking a solution to the universal conundrum of battery disposal, John ponders the value of things we hold onto -- and what we throw away.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/WRmW2/8aD_kZrlVfbAToFZQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211073200 -0800" stop="20261211084600 -0800">
+    <title lang="en">Shouting Fire: Stories From The Edge of Free Speech</title>
+    <desc lang="en">This documentary explores the social and political trends that have shaped our attitudes about free speech.</desc>
+    <date>2009</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211103800 -0500" stop="20261211113700 -0500">
+    <title lang="en">Backwash</title>
+    <desc lang="en">Russell tells Sobotka the investigation is over, but a computer is cloned, and when a container goes missing, the cops follow.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/0kcDd/bjK5Q52J4-WI--2Pg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211074200 -0800" stop="20261211084100 -0800">
+    <title lang="en">Hard Cases</title>
+    <desc lang="en">Sobotka reprimands his nephew Nick for stealing the cameras and orders him to bring the cargo back.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cYW42/LdVpiyqTDacU-oASQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211104500 -0500" stop="20261211130200 -0500">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211104500 -0500" stop="20261211130200 -0500">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211105300 -0500" stop="20261211112200 -0500">
+    <title lang="en">How to Watch Birds</title>
+    <desc lang="en">After realizing too much of his life is spent inside, John tries out birding, which opens up a world of possibility ... and dubious claims.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EV9R7/OMSBahIc5hUJFFl_g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211105700 -0500" stop="20261211111800 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211075900 -0800" stop="20261211082800 -0800">
+    <title lang="en">How To Remember Your Dreams</title>
+    <desc lang="en">After years of rooting his life in non-fiction, John drifts from the world of rational thought in hopes of finally remembering his dreams.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/rK4pW/aJJlUiumULgKLJ6Xw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211081100 -0800" stop="20261211091500 -0800">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211081100 -0800" stop="20261211091500 -0800">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211111800 -0500" stop="20261211122000 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211112200 -0500" stop="20261211120000 -0500">
+    <title lang="en">How to Track Your Package</title>
+    <desc lang="en">After having a delivery stolen, John investigates how to keep his packages secure.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vktz3/_DnE2e_jvy8iK-Bjg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211082800 -0800" stop="20261211085700 -0800">
+    <title lang="en">How To Be Spontaneous</title>
+    <desc lang="en">Though determined to let fate be his guide, John's attempt at spontaneity doesn't go as planned.</desc>
+    <date>2021</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/4B5EQ/8QL_FSeb2c8cO0nEQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211113700 -0500" stop="20261211123500 -0500">
+    <title lang="en">Duck and Cover</title>
+    <desc lang="en">McNulty is back to his old self, on a drunken binge of legendary proportions.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/o7oNn/mWPP_T3d1SeGjhn0g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211084100 -0800" stop="20261211093900 -0800">
+    <title lang="en">Undertow</title>
+    <desc lang="en">Ziggy loses his prized Camaro to drug dealers who aren't buying his alibis about not paying up.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gFQWF/VQEtoNaQITYwtxCRA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211084600 -0800" stop="20261211102000 -0800">
+    <title lang="en">Wild Wild Space</title>
+    <desc lang="en">This documentary follows three rocket and satellite companies – Astra Space, Rocket Lab, and Planet Labs – and their idiosyncratic founders' quests to conquer the burgeoning space industry.</desc>
+    <date>2024</date>
+    <category lang="en">Documentary</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211085700 -0800" stop="20261211092600 -0800">
+    <title lang="en">How to Find a Public Restroom</title>
+    <desc lang="en">As the availability of public restrooms dwindles in NYC, John tries to find clever ways to relieve himself.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/HrTU9/cF3O9FHxIE1TmngGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211120000 -0500" stop="20261211123300 -0500">
+    <title lang="en">Wellness</title>
+    <desc lang="en">To hack the wellness industry, Oobah concocts a beauty serum made of children's tears and a supplement containing lab-grown human meat.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ZIhHb/wq4f9dH02eScorlIA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211120200 -0500" stop="20261211134200 -0500">
+    <title lang="en">Blumhouse's Truth or Dare</title>
+    <desc lang="en">A seemingly innocent game of truth or dare takes a sinister supernatural turn for a group of vacationing college students.</desc>
+    <date>2018</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211090600 -0800" stop="20261211105700 -0800">
+    <title lang="en">The Magic Faraway Tree</title>
+    <desc lang="en">This family tale follows Polly and Tim and their children Beth, Joe and Fran – a modern family who are forced to relocate to the remote English countryside, where they discover a magical tree and its extraordinary and eccentric residents.</desc>
+    <date>2026</date>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Epic Quests</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/-PAbp/nrYvgG3u-pXaUDAog.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211091500 -0800" stop="20261211094900 -0800">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211091500 -0800" stop="20261211094900 -0800">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211122000 -0500" stop="20261211140000 -0500">
+    <title lang="en">Christmas with the Kranks</title>
+    <desc lang="en">Tim Allen and Jamie Lee Curtis star in this Christmas comedy as a married couple who decides to skip Christmas since her daughter is in Peru. But when she decides to come home at the last minute, they must rush to get Christmas set up for her.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211092600 -0800" stop="20261211095500 -0800">
+    <title lang="en">How to Clean Your Ears</title>
+    <desc lang="en">After having his ears properly cleaned, John wonders if better hearing is what he actually wants.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/sG_9t/ORVAF3CULIbDQ5cKw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211123300 -0500" stop="20261211142900 -0500">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211123500 -0500" stop="20261211133400 -0500">
+    <title lang="en">Stray Rounds</title>
+    <desc lang="en">Bodie's effort to improve sales ends disastrously, forcing Bell to rethink his strategy.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/tM9Xk/rLAqhIjgdM_f426kQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211093900 -0800" stop="20261211103800 -0800">
+    <title lang="en">All Prologue</title>
+    <desc lang="en">Trying to let go of police work and return to his marriage, McNulty gives up on identifying his Jane Doe.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/r0vPh/vq5KMd6fHuuOE9FIw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211094900 -0800" stop="20261211104500 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211094900 -0800" stop="20261211104500 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211095500 -0800" stop="20261211102400 -0800">
+    <title lang="en">How to Work Out</title>
+    <desc lang="en">John starts working out and tracks the pros and cons of big.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/587yO/DZYZp4c3Cxmv0djQg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211130200 -0500" stop="20261211151400 -0500">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211130200 -0500" stop="20261211151400 -0500">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211102000 -0800" stop="20261211120200 -0800">
+    <title lang="en">The Apollo</title>
+    <desc lang="en">The unique history and legacy of New York City's landmark Apollo Theater is explored in this documentary.</desc>
+    <date>2019</date>
+    <category lang="en">History &amp; Civilizations</category>
+    <category lang="en">Pop Culture &amp; Celebrities</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/QrT6U/RBofKIBPWDPaqJICg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211102400 -0800" stop="20261211105300 -0800">
+    <title lang="en">How to Watch the Game</title>
+    <desc lang="en">John’s discovery of the deeply-embedded rituals and bonding in sports leads to a greater appreciation of the game.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/knN0c/Ksdj5PJaqth_OpUcg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211133400 -0500" stop="20261211143300 -0500">
+    <title lang="en">Storm Warnings</title>
+    <desc lang="en">Bodie is unhappy that Proposition Joe's people are slinging on his turf.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EAauS/fxxH7E8VcpTh7FY5w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211103800 -0800" stop="20261211113700 -0800">
+    <title lang="en">Backwash</title>
+    <desc lang="en">Russell tells Sobotka the investigation is over, but a computer is cloned, and when a container goes missing, the cops follow.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/0kcDd/bjK5Q52J4-WI--2Pg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211134200 -0500" stop="20261211153400 -0500">
+    <title lang="en">The Conjuring</title>
+    <desc lang="en">A family calls on supernatural investigators Ed &amp; Lorraine Warren for help against a terrifying evil in their house.</desc>
+    <date>2013</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211104500 -0800" stop="20261211130200 -0800">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211104500 -0800" stop="20261211130200 -0800">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211105300 -0800" stop="20261211112200 -0800">
+    <title lang="en">How to Watch Birds</title>
+    <desc lang="en">After realizing too much of his life is spent inside, John tries out birding, which opens up a world of possibility ... and dubious claims.</desc>
+    <date>2023</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EV9R7/OMSBahIc5hUJFFl_g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211105700 -0800" stop="20261211111800 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211140000 -0500" stop="20261211153400 -0500">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211111800 -0800" stop="20261211122000 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211112200 -0800" stop="20261211120000 -0800">
+    <title lang="en">How to Track Your Package</title>
+    <desc lang="en">After having a delivery stolen, John investigates how to keep his packages secure.</desc>
+    <date>2023</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vktz3/_DnE2e_jvy8iK-Bjg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211142900 -0500" stop="20261211163700 -0500">
+    <title lang="en">Blue Beetle</title>
+    <desc lang="en">College grad Jaime Reyes and his close-knit family must reluctantly accept Jaime's destiny: to become the Super Hero Blue Beetle.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211143300 -0500" stop="20261211153200 -0500">
+    <title lang="en">Bad Dreams</title>
+    <desc lang="en">With the clock ticking, the Detail makes a desperate move, and Daniels reams out Landsman for dropping the ball.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/98H6E/YKjriHdJ3_K-5dDYw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211113700 -0800" stop="20261211123500 -0800">
+    <title lang="en">Duck and Cover</title>
+    <desc lang="en">McNulty is back to his old self, on a drunken binge of legendary proportions.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/o7oNn/mWPP_T3d1SeGjhn0g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211120000 -0800" stop="20261211123300 -0800">
+    <title lang="en">Wellness</title>
+    <desc lang="en">To hack the wellness industry, Oobah concocts a beauty serum made of children's tears and a supplement containing lab-grown human meat.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ZIhHb/wq4f9dH02eScorlIA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211120200 -0800" stop="20261211134200 -0800">
+    <title lang="en">Blumhouse's Truth or Dare</title>
+    <desc lang="en">A seemingly innocent game of truth or dare takes a sinister supernatural turn for a group of vacationing college students.</desc>
+    <date>2018</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211151400 -0500" stop="20261211171300 -0500">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211151400 -0500" stop="20261211171300 -0500">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211122000 -0800" stop="20261211140000 -0800">
+    <title lang="en">Christmas with the Kranks</title>
+    <desc lang="en">Tim Allen and Jamie Lee Curtis star in this Christmas comedy as a married couple who decides to skip Christmas since her daughter is in Peru. But when she decides to come home at the last minute, they must rush to get Christmas set up for her.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211153200 -0500" stop="20261211163500 -0500">
+    <title lang="en">Port in a Storm</title>
+    <desc lang="en">The Detail has a setback, and needs a new cooperator, while Russell and Bunk revisit Philly, looking for evidence.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/u9XDd/ve99U7oLJG243u3IQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211123300 -0800" stop="20261211142900 -0800">
+    <title lang="en">Space Jam: A New Legacy</title>
+    <desc lang="en">In "Space Jam: A New Legacy" the ready-for-action Looney Tunes destroy convention, supercharge their unique talents and surprise even "King" James by playing the game their own way.</desc>
+    <date>2021</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211153400 -0500" stop="20261211174800 -0500">
+    <title lang="en">The Conjuring 2</title>
+    <desc lang="en">In this spine-tingling tale inspired by the real-life Enfield Haunting, paranormal investigators Ed and Lorraine Warren come to the aid of a single mother and her four children who are being terrorized by a malevolent spirit.</desc>
+    <date>2016</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Supernatural</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211153400 -0500" stop="20261211163600 -0500">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211123500 -0800" stop="20261211133400 -0800">
+    <title lang="en">Stray Rounds</title>
+    <desc lang="en">Bodie's effort to improve sales ends disastrously, forcing Bell to rethink his strategy.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/tM9Xk/rLAqhIjgdM_f426kQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211130200 -0800" stop="20261211151400 -0800">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211130200 -0800" stop="20261211151400 -0800">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211133400 -0800" stop="20261211143300 -0800">
+    <title lang="en">Storm Warnings</title>
+    <desc lang="en">Bodie is unhappy that Proposition Joe's people are slinging on his turf.</desc>
+    <date>2003</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EAauS/fxxH7E8VcpTh7FY5w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211163500 -0500" stop="20261211173400 -0500">
+    <title lang="en">Time After Time</title>
+    <desc lang="en">In the Season Three premiere, a wave of urban reform brings down the notorious Franklin Terrace public housing towers.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/8qhhc/-3ovzv3ywkIg7t_dw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211163600 -0500" stop="20261211173800 -0500">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211163700 -0500" stop="20261211171000 -0500">
+    <title lang="en">Wellness</title>
+    <desc lang="en">To hack the wellness industry, Oobah concocts a beauty serum made of children's tears and a supplement containing lab-grown human meat.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ZIhHb/wq4f9dH02eScorlIA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211134200 -0800" stop="20261211153400 -0800">
+    <title lang="en">The Conjuring</title>
+    <desc lang="en">A family calls on supernatural investigators Ed &amp; Lorraine Warren for help against a terrifying evil in their house.</desc>
+    <date>2013</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211140000 -0800" stop="20261211153400 -0800">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211171000 -0500" stop="20261211172700 -0500">
+    <title lang="en">Mi Casa</title>
+    <desc lang="en">2021 Latinx Short Film Competition Winner. Two ghostly sisters must deal with a young man who tries to contact them through a ouija board.</desc>
+    <date>2022</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Family Relationships</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/H4H2z/wjw0-lBArh90D3Yfw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211171300 -0500" stop="20261211173600 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211171300 -0500" stop="20261211173500 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211172700 -0500" stop="20261211180100 -0500">
+    <title lang="en">Release the Brown Fat</title>
+    <desc lang="en">Writer Greg Russo arrives at Ludlow College to support his daughter Katie as her marriage begins to implode.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/5XJ_R/E1RaT2tKHm7kcMGgQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211142900 -0800" stop="20261211163700 -0800">
+    <title lang="en">Blue Beetle</title>
+    <desc lang="en">College grad Jaime Reyes and his close-knit family must reluctantly accept Jaime's destiny: to become the Super Hero Blue Beetle.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211143300 -0800" stop="20261211153200 -0800">
+    <title lang="en">Bad Dreams</title>
+    <desc lang="en">With the clock ticking, the Detail makes a desperate move, and Daniels reams out Landsman for dropping the ball.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/98H6E/YKjriHdJ3_K-5dDYw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211173400 -0500" stop="20261211183300 -0500">
+    <title lang="en">All Due Respect</title>
+    <desc lang="en">Omar continues his bold strikes on Barksdale stash houses, which are now heavily guarded.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/92tVm/DbGOpFz6K2t-kvEIg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211173500 -0500" stop="20261211180900 -0500">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211173600 -0500" stop="20261211180900 -0500">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211173800 -0500" stop="20261211183800 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211174800 -0500" stop="20261211194000 -0500">
+    <title lang="en">The Conjuring: The Devil Made Me Do It</title>
+    <desc lang="en">Paranormal investigators Ed and Lorraine Warren risk their lives to prove the innocence of the accused and the existence of evil forces when a murder suspect claims demonic possession as a defense.</desc>
+    <date>2021</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211180100 -0500" stop="20261211183100 -0500">
+    <title lang="en">Trousers</title>
+    <desc lang="en">When Katie’s future at Ludlow is thrown into question, Walt offers Greg a deal to keep them both on campus.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MWqdb/scDaHUZIZB3yE4PjQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211180900 -0500" stop="20261211190500 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211180900 -0500" stop="20261211190500 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211151400 -0800" stop="20261211171300 -0800">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211151400 -0800" stop="20261211171300 -0800">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211183100 -0500" stop="20261211190300 -0500">
+    <title lang="en">White Whale</title>
+    <desc lang="en">While Greg endures his first day of teaching at Ludlow, Katie struggles with her suspension. Later, Archie decides to help Sunny find a suitable advisor, and Dylan is presented with an unexpected new opportunity.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VtCIg/nQAS6QfXG4l1y2HzA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211153200 -0800" stop="20261211163500 -0800">
+    <title lang="en">Port in a Storm</title>
+    <desc lang="en">The Detail has a setback, and needs a new cooperator, while Russell and Bunk revisit Philly, looking for evidence.</desc>
+    <date>2003</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/u9XDd/ve99U7oLJG243u3IQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211183300 -0500" stop="20261211193200 -0500">
+    <title lang="en">Dead Soldiers</title>
+    <desc lang="en">Colvin feels the sting of Burrell and Rawls during a Comstat assessment of his district's felony numbers.</desc>
+    <date>2004</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/wHcND/GAEqpvZ4YN_chrdiw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211153400 -0800" stop="20261211174800 -0800">
+    <title lang="en">The Conjuring 2</title>
+    <desc lang="en">In this spine-tingling tale inspired by the real-life Enfield Haunting, paranormal investigators Ed and Lorraine Warren come to the aid of a single mother and her four children who are being terrorized by a malevolent spirit.</desc>
+    <date>2016</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Supernatural</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211153400 -0800" stop="20261211163600 -0800">
+    <title lang="en">The Running Grave: Part 1</title>
+    <desc lang="en">After being contacted by a couple desperate to reunite with their estranged son, Strike and Robin set out to investigate an alleged cult.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/6GAHa/nS8TktZSW5KVzj66w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211183800 -0500" stop="20261211203500 -0500">
+    <title lang="en">Ocean's Eleven</title>
+    <desc lang="en">Less than 24 hours after being paroled, suave criminal Danny Ocean handpicks a top-notch team of smooth operators to pull off the ultimate Las Vegas heist in this stylish remake of the 1960 Rat Pack classic.</desc>
+    <date>2001</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211190300 -0500" stop="20261211193700 -0500">
+    <title lang="en">Angry, Like An Angry Person</title>
+    <desc lang="en">To avoid Walt's party, Greg throws himself into helping a student. With her suspension lifted, Katie contemplates casual dating.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/7xWUN/hEsyxkmVp87H7sDGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211190500 -0500" stop="20261211200500 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211190500 -0500" stop="20261211200500 -0500">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211193200 -0500" stop="20261211203100 -0500">
+    <title lang="en">Amsterdam</title>
+    <desc lang="en">West Baltimore residents get some surprising straight talk at a community meeting from Major Colvin.</desc>
+    <date>2004</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gcUfe/hsA04o9eDmmN33E9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211163500 -0800" stop="20261211173400 -0800">
+    <title lang="en">Time After Time</title>
+    <desc lang="en">In the Season Three premiere, a wave of urban reform brings down the notorious Franklin Terrace public housing towers.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/8qhhc/-3ovzv3ywkIg7t_dw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211163600 -0800" stop="20261211173800 -0800">
+    <title lang="en">The Running Grave: Part 2</title>
+    <desc lang="en">As Robin goes undercover, Strikes looks for insights on the church's charismatic leaders...and the suspicious death of their daughter.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Mystery &amp; Suspense</category>
+    <category lang="en">Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/oYg5u/doCG2niBaYLpu_Fmw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211193700 -0500" stop="20261211200800 -0500">
+    <title lang="en">Mr. Razzles</title>
+    <desc lang="en">When his ex-wife Beth shows up for a dedication ceremony on campus, Greg starts to backslide into old habits. Later, Katie reconnects with Archie, and Dylan finds herself flourishing in her new role.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/e5MLi/co9SuqkJoXBNhwn9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211163700 -0800" stop="20261211171000 -0800">
+    <title lang="en">Wellness</title>
+    <desc lang="en">To hack the wellness industry, Oobah concocts a beauty serum made of children's tears and a supplement containing lab-grown human meat.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ZIhHb/wq4f9dH02eScorlIA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211194000 -0500" stop="20261211215600 -0500">
+    <title lang="en">The Conjuring: Last Rites</title>
+    <desc lang="en">From New Line Cinema comes the ninth entry in the more than $2 billion theatrical Conjuring Universe, The Conjuring: Last Rites, which delivers another thrilling chapter based on real events.</desc>
+    <date>2025</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261211200500 -0500" stop="20261211220000 -0500">
+    <title lang="en">Mamma Mia! Here We Go Again</title>
+    <desc lang="en">Join the celebration and discover how it all began! Ten years after Mamma Mia! The Movie, the film's original cast returns in this musical sequel.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Musical</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211200500 -0500" stop="20261211220000 -0500">
+    <title lang="en">Mamma Mia! Here We Go Again</title>
+    <desc lang="en">Join the celebration and discover how it all began! Ten years after Mamma Mia! The Movie, the film's original cast returns in this musical sequel.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Musical</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211200800 -0500" stop="20261211203900 -0500">
+    <title lang="en">Cop Hawk</title>
+    <desc lang="en">While relishing in his new fling, Greg offers a struggling Tommy a place to crash. Later, Katie confronts the student behind some personal campus graffiti, Dylan impresses Walt in her new role, and Sunny wrestles with a prestigious job offer.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/jvqLl/lYbVQ2NoepX_wG78w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211171000 -0800" stop="20261211172700 -0800">
+    <title lang="en">Mi Casa</title>
+    <desc lang="en">2021 Latinx Short Film Competition Winner. Two ghostly sisters must deal with a young man who tries to contact them through a ouija board.</desc>
+    <date>2022</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Family Relationships</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/H4H2z/wjw0-lBArh90D3Yfw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211171300 -0800" stop="20261211173500 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211171300 -0800" stop="20261211173600 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211172700 -0800" stop="20261211180100 -0800">
+    <title lang="en">Release the Brown Fat</title>
+    <desc lang="en">Writer Greg Russo arrives at Ludlow College to support his daughter Katie as her marriage begins to implode.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/5XJ_R/E1RaT2tKHm7kcMGgQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211203100 -0500" stop="20261211213000 -0500">
+    <title lang="en">Straight and True</title>
+    <desc lang="en">Frustrated in his reform efforts, Colvin delivers a message to the next level of corner management.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/44XPG/Ho8DpI5N9eLd0kbDA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211173400 -0800" stop="20261211183300 -0800">
+    <title lang="en">All Due Respect</title>
+    <desc lang="en">Omar continues his bold strikes on Barksdale stash houses, which are now heavily guarded.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/92tVm/DbGOpFz6K2t-kvEIg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211173500 -0800" stop="20261211180900 -0800">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211203500 -0500" stop="20261211224100 -0500">
+    <title lang="en">Ocean's Twelve</title>
+    <desc lang="en">George Clooney and his merry band of crooks come out of retirement in this sequel to Ocean's Eleven. Caught by the mogul they robbed of $160 million three years ago, Danny Ocean and his crew have to plan an even bigger heist to pay back the money.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211173600 -0800" stop="20261211180900 -0800">
+    <title lang="en">Dating Apps</title>
+    <desc lang="en">After hearing his friends' frustration with the current dating landscape, Oobah creates an app for the AI era in which users communicate with a "fully conscious chatbot" – but the participants don't know they're actually talking to a real person.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/grm4A/USXQy6f6dpXrFeLAQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211173800 -0800" stop="20261211183800 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211203900 -0500" stop="20261211211000 -0500">
+    <title lang="en">All the Dogs' Names</title>
+    <desc lang="en">Greg, Cristle, and Tommy attempt a return to normalcy after an embarrassing mishap. Meanwhile, Archie meets Sunny's father, Walt offers Dylan a new position following Dean Riggs' return, and Katie deals with her evolving feelings for Archie.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Yc5uC/WEFN7ta7NSPkHyXDQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211174800 -0800" stop="20261211194000 -0800">
+    <title lang="en">The Conjuring: The Devil Made Me Do It</title>
+    <desc lang="en">Paranormal investigators Ed and Lorraine Warren risk their lives to prove the innocence of the accused and the existence of evil forces when a murder suspect claims demonic possession as a defense.</desc>
+    <date>2021</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211180100 -0800" stop="20261211183100 -0800">
+    <title lang="en">Trousers</title>
+    <desc lang="en">When Katie’s future at Ludlow is thrown into question, Walt offers Greg a deal to keep them both on campus.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MWqdb/scDaHUZIZB3yE4PjQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211180900 -0800" stop="20261211190500 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211180900 -0800" stop="20261211190500 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211211000 -0500" stop="20261211214000 -0500">
+    <title lang="en">Nobody Spook It</title>
+    <desc lang="en">While Greg tries to support an increasingly emotional Katie, Dylan attempts to steer a promising student towards poetry. Later, Sunny is delighted when Archie starts to engage more with her pregnancy.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l4vNm/sTiDnFW9g01E-Vh_Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211213000 -0500" stop="20261211222800 -0500">
+    <title lang="en">Homecoming</title>
+    <desc lang="en">Stringer Bell gets an education in construction management; Bunk uses shoe-leather to catch up with Omar.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lU96-/IVFtMGzMGia4qi3ZA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211183100 -0800" stop="20261211190300 -0800">
+    <title lang="en">White Whale</title>
+    <desc lang="en">While Greg endures his first day of teaching at Ludlow, Katie struggles with her suspension. Later, Archie decides to help Sunny find a suitable advisor, and Dylan is presented with an unexpected new opportunity.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VtCIg/nQAS6QfXG4l1y2HzA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211183300 -0800" stop="20261211193200 -0800">
+    <title lang="en">Dead Soldiers</title>
+    <desc lang="en">Colvin feels the sting of Burrell and Rawls during a Comstat assessment of his district's felony numbers.</desc>
+    <date>2004</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/wHcND/GAEqpvZ4YN_chrdiw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211183800 -0800" stop="20261211203500 -0800">
+    <title lang="en">Ocean's Eleven</title>
+    <desc lang="en">Less than 24 hours after being paroled, suave criminal Danny Ocean handpicks a top-notch team of smooth operators to pull off the ultimate Las Vegas heist in this stylish remake of the 1960 Rat Pack classic.</desc>
+    <date>2001</date>
+    <category lang="en">Action</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211214000 -0500" stop="20261211221100 -0500">
+    <title lang="en">Ludlow’s Fourth Hottest Professor</title>
+    <desc lang="en">Thriving in and out of the classroom, Greg empowers the hockey team before a key game. Meanwhile, Archie receives feedback on his book and Katie focuses on getting tenure – which reveals the extent of her parents’ involvement in her life.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SxQmU/P80mXEcCF6fdeJRrg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211215600 -0500" stop="20261211234700 -0500">
+    <title lang="en">Backrooms</title>
+    <desc lang="en">A strange doorway appears in the basement of a furniture showroom, leading to an endless network of interconnected rooms where time bends and the only thing scarier than getting lost is the sense that something is lying in wait.</desc>
+    <date>2026</date>
+    <category lang="en">Occult</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/pDFNo/nCSXwFs98ocGHdFLg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211220000 -0500" stop="20261211222600 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211220000 -0500" stop="20261211222600 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211190300 -0800" stop="20261211193700 -0800">
+    <title lang="en">Angry, Like An Angry Person</title>
+    <desc lang="en">To avoid Walt's party, Greg throws himself into helping a student. With her suspension lifted, Katie contemplates casual dating.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/7xWUN/hEsyxkmVp87H7sDGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211190500 -0800" stop="20261211200500 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211190500 -0800" stop="20261211200500 -0800">
+    <title lang="en">Pasadena</title>
+    <desc lang="en">In their hometown of the wider Los Angeles area, the podcasters look into the case of the 1980s "Just Sweats" insurance scandal, as well as the bizarre, botched kidnapping of Frank Sinatra Jr.</desc>
+    <date>2026</date>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vYswY/D_ASuvkLAH8g_oAtA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211221100 -0500" stop="20261211224200 -0500">
+    <title lang="en">Songs for Raisa</title>
+    <desc lang="en">After setting boundaries with her parents, Katie makes a decision about her marriage to Archie – who has his own talk with Sunny about the future. Then, as he grapples with Katie's independence, Greg prepares to say goodbye to his semester at Ludlow.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gkbql/Qrg0T34ssIPU-PTEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211222600 -0500" stop="20261211225200 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211222600 -0500" stop="20261211225200 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211222800 -0500" stop="20261211232400 -0500">
+    <title lang="en">Back Burners</title>
+    <desc lang="en">Herc discovers a blast from the past, which he belatedly reveals to his ex-colleagues.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/x1_M6/QDEkUZihRuYeYvvWw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211193200 -0800" stop="20261211203100 -0800">
+    <title lang="en">Amsterdam</title>
+    <desc lang="en">West Baltimore residents get some surprising straight talk at a community meeting from Major Colvin.</desc>
+    <date>2004</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classics</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gcUfe/hsA04o9eDmmN33E9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211193700 -0800" stop="20261211200800 -0800">
+    <title lang="en">Mr. Razzles</title>
+    <desc lang="en">When his ex-wife Beth shows up for a dedication ceremony on campus, Greg starts to backslide into old habits. Later, Katie reconnects with Archie, and Dylan finds herself flourishing in her new role.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/e5MLi/co9SuqkJoXBNhwn9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211194000 -0800" stop="20261211215600 -0800">
+    <title lang="en">The Conjuring: Last Rites</title>
+    <desc lang="en">From New Line Cinema comes the ninth entry in the more than $2 billion theatrical Conjuring Universe, The Conjuring: Last Rites, which delivers another thrilling chapter based on real events.</desc>
+    <date>2025</date>
+    <category lang="en">Horror</category>
+    <category lang="en">Supernatural</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261211224100 -0500" stop="20261212004400 -0500">
+    <title lang="en">Ocean's Thirteen</title>
+    <desc lang="en">In the third installment of the saga, George Clooney, Brad Pitt and Matt Damon return as the usual expert thieves with a different goal: to return to Las Vegas and exact revenge on the mogul (Al Pacino) who betrayed one of their own.</desc>
+    <date>2007</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211224200 -0500" stop="20261211231500 -0500">
+    <title lang="en">Life goes by too f**king fast, it really does.</title>
+    <desc lang="en">After an embarrassing incident at work, Ron Trosper tries to solve the problem.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/FC_f-/PUf5sY_8iBKa_v9Qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211225200 -0500" stop="20261211234800 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211225200 -0500" stop="20261211234800 -0500">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211200500 -0800" stop="20261211220000 -0800">
+    <title lang="en">Mamma Mia! Here We Go Again</title>
+    <desc lang="en">Join the celebration and discover how it all began! Ten years after Mamma Mia! The Movie, the film's original cast returns in this musical sequel.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Musical</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261211200500 -0800" stop="20261211220000 -0800">
+    <title lang="en">Mamma Mia! Here We Go Again</title>
+    <desc lang="en">Join the celebration and discover how it all began! Ten years after Mamma Mia! The Movie, the film's original cast returns in this musical sequel.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Musical</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Romantic Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211200800 -0800" stop="20261211203900 -0800">
+    <title lang="en">Cop Hawk</title>
+    <desc lang="en">While relishing in his new fling, Greg offers a struggling Tommy a place to crash. Later, Katie confronts the student behind some personal campus graffiti, Dylan impresses Walt in her new role, and Sunny wrestles with a prestigious job offer.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/jvqLl/lYbVQ2NoepX_wG78w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211231500 -0500" stop="20261211234400 -0500">
+    <title lang="en">New blood. There's 5 Rons now.</title>
+    <desc lang="en">Ron aids in Natalie's wedding preparation and continues to try to solve the problem.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LnbtS/X5us122SLQohQZa2A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261211232400 -0500" stop="20261212002300 -0500">
+    <title lang="en">Moral Midgetry</title>
+    <desc lang="en">With Amsterdam running full-tilt, Carver and Truck discover there really is no honor among thieves.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VZzsk/9RSHx07EgUJeKHxqg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211203100 -0800" stop="20261211213000 -0800">
+    <title lang="en">Straight and True</title>
+    <desc lang="en">Frustrated in his reform efforts, Colvin delivers a message to the next level of corner management.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/44XPG/Ho8DpI5N9eLd0kbDA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211203500 -0800" stop="20261211224100 -0800">
+    <title lang="en">Ocean's Twelve</title>
+    <desc lang="en">George Clooney and his merry band of crooks come out of retirement in this sequel to Ocean's Eleven. Caught by the mogul they robbed of $160 million three years ago, Danny Ocean and his crew have to plan an even bigger heist to pay back the money.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211203900 -0800" stop="20261211211000 -0800">
+    <title lang="en">All the Dogs' Names</title>
+    <desc lang="en">Greg, Cristle, and Tommy attempt a return to normalcy after an embarrassing mishap. Meanwhile, Archie meets Sunny's father, Walt offers Dylan a new position following Dean Riggs' return, and Katie deals with her evolving feelings for Archie.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Yc5uC/WEFN7ta7NSPkHyXDQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261211234400 -0500" stop="20261212001400 -0500">
+    <title lang="en">@BrownDerbyHistoricVids Little bit of Hollywood? Okayyy.</title>
+    <desc lang="en">After an unnerving encounter, Ron installs a security system at his house and doubles down on his pursuit.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EdI3k/kouvkdp7yZh1xAc0g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261211234700 -0500" stop="20261212015400 -0500">
+    <title lang="en">The Bride!</title>
+    <desc lang="en">From Maggie Gyllenhaal and starring Jessie Buckley and Christian Bale comes THE BRIDE! A bold, iconoclastic take on one of the world's most compelling stories.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Creatures</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Romance</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/0t5cW/L5YJlof-5XnJK2_Kw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261211234800 -0500" stop="20261212001400 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261211234800 -0500" stop="20261212001400 -0500">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211211000 -0800" stop="20261211214000 -0800">
+    <title lang="en">Nobody Spook It</title>
+    <desc lang="en">While Greg tries to support an increasingly emotional Katie, Dylan attempts to steer a promising student towards poetry. Later, Sunny is delighted when Archie starts to engage more with her pregnancy.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l4vNm/sTiDnFW9g01E-Vh_Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211213000 -0800" stop="20261211222800 -0800">
+    <title lang="en">Homecoming</title>
+    <desc lang="en">Stringer Bell gets an education in construction management; Bunk uses shoe-leather to catch up with Omar.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lU96-/IVFtMGzMGia4qi3ZA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211214000 -0800" stop="20261211221100 -0800">
+    <title lang="en">Ludlow’s Fourth Hottest Professor</title>
+    <desc lang="en">Thriving in and out of the classroom, Greg empowers the hockey team before a key game. Meanwhile, Archie receives feedback on his book and Katie focuses on getting tenure – which reveals the extent of her parents’ involvement in her life.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SxQmU/P80mXEcCF6fdeJRrg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211215600 -0800" stop="20261211234700 -0800">
+    <title lang="en">Backrooms</title>
+    <desc lang="en">A strange doorway appears in the basement of a furniture showroom, leading to an endless network of interconnected rooms where time bends and the only thing scarier than getting lost is the sense that something is lying in wait.</desc>
+    <date>2026</date>
+    <category lang="en">Occult</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/pDFNo/nCSXwFs98ocGHdFLg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211220000 -0800" stop="20261211222600 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211220000 -0800" stop="20261211222600 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211221100 -0800" stop="20261211224200 -0800">
+    <title lang="en">Songs for Raisa</title>
+    <desc lang="en">After setting boundaries with her parents, Katie makes a decision about her marriage to Archie – who has his own talk with Sunny about the future. Then, as he grapples with Katie's independence, Greg prepares to say goodbye to his semester at Ludlow.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gkbql/Qrg0T34ssIPU-PTEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211222600 -0800" stop="20261211225200 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211222600 -0800" stop="20261211225200 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211222800 -0800" stop="20261211232400 -0800">
+    <title lang="en">Back Burners</title>
+    <desc lang="en">Herc discovers a blast from the past, which he belatedly reveals to his ex-colleagues.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/x1_M6/QDEkUZihRuYeYvvWw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261211224100 -0800" stop="20261212004400 -0800">
+    <title lang="en">Ocean's Thirteen</title>
+    <desc lang="en">In the third installment of the saga, George Clooney, Brad Pitt and Matt Damon return as the usual expert thieves with a different goal: to return to Las Vegas and exact revenge on the mogul (Al Pacino) who betrayed one of their own.</desc>
+    <date>2007</date>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211224200 -0800" stop="20261211231500 -0800">
+    <title lang="en">Life goes by too f**king fast, it really does.</title>
+    <desc lang="en">After an embarrassing incident at work, Ron Trosper tries to solve the problem.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/FC_f-/PUf5sY_8iBKa_v9Qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211225200 -0800" stop="20261211234800 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211225200 -0800" stop="20261211234800 -0800">
+    <title lang="en">The Talk of the Town</title>
+    <desc lang="en">Bertha and Larry take charge of George's business troubles, Marian weighs her options, and Peggy meets William's Newport friends.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/9tBp5/Bviv6qC5e4T6sn0cg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211231500 -0800" stop="20261211234400 -0800">
+    <title lang="en">New blood. There's 5 Rons now.</title>
+    <desc lang="en">Ron aids in Natalie's wedding preparation and continues to try to solve the problem.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LnbtS/X5us122SLQohQZa2A.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261211232400 -0800" stop="20261212002300 -0800">
+    <title lang="en">Moral Midgetry</title>
+    <desc lang="en">With Amsterdam running full-tilt, Carver and Truck discover there really is no honor among thieves.</desc>
+    <date>2004</date>
+    <category lang="en">Classics</category>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Investigations</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VZzsk/9RSHx07EgUJeKHxqg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261211234400 -0800" stop="20261212001400 -0800">
+    <title lang="en">@BrownDerbyHistoricVids Little bit of Hollywood? Okayyy.</title>
+    <desc lang="en">After an unnerving encounter, Ron installs a security system at his house and doubles down on his pursuit.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/EdI3k/kouvkdp7yZh1xAc0g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261211234700 -0800" stop="20261212015400 -0800">
+    <title lang="en">The Bride!</title>
+    <desc lang="en">From Maggie Gyllenhaal and starring Jessie Buckley and Christian Bale comes THE BRIDE! A bold, iconoclastic take on one of the world's most compelling stories.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Dramas</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Creatures</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Romance</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/0t5cW/L5YJlof-5XnJK2_Kw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261211234800 -0800" stop="20261212001400 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261211234800 -0800" stop="20261212001400 -0800">
+    <title lang="en">Hamster Wheel</title>
+    <desc lang="en">In Pompano Beach, a former political prisoner turned endurance athlete attempts to cross the Atlantic Ocean in a homemade, human-sized hamster ball, drawing the attention of onlookers...and the Coast Guard.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/207se/YXmRzyLW48zH2gjNw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+</tv>
