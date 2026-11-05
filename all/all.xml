@@ -1,0 +1,2277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="VinhEPG v1.0.0" generator-info-url="https://github.com/huuvinh-dev/epg-file">
+  <channel id="hbo-east">
+    <display-name lang="en">HBO East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-east">
+    <display-name lang="en">HBO2 East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-east">
+    <display-name lang="en">HBO Signature East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-east">
+    <display-name lang="en">HBO Comedy East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-east">
+    <display-name lang="en">HBO Zone East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-east">
+    <display-name lang="en">HBO Latino East</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-west">
+    <display-name lang="en">HBO West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo2-west">
+    <display-name lang="en">HBO2 West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-signature-west">
+    <display-name lang="en">HBO Signature West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-comedy-west">
+    <display-name lang="en">HBO Comedy West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-zone-west">
+    <display-name lang="en">HBO Zone West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <channel id="hbo-latino-west">
+    <display-name lang="en">HBO Latino West</display-name>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </channel>
+  <programme channel="hbo-comedy-east" start="20261205000400 -0500" stop="20261205003400 -0500">
+    <title lang="en">The Holiday</title>
+    <desc lang="en">In Ibiza for Sam and Frank's 10-year anniversary, Alex finds herself on a couples' holiday with her ex-husband Lorcan and ex-fling Patrick, both of their new girlfriends, and Ruari as her plus one.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SdDmD/sXj7br1gn3j6oYRHw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205000600 -0500" stop="20261205003500 -0500">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205000800 -0500" stop="20261205003000 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205000800 -0500" stop="20261205003000 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205003000 -0500" stop="20261205005200 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205003000 -0500" stop="20261205005200 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205003400 -0500" stop="20261205010400 -0500">
+    <title lang="en">Desperate Measures</title>
+    <desc lang="en">After getting asked out on a date, Alex tries to make sense of where things stand with Patrick. As Ruari starts his internship at the agency, Sam and Alex attempt to win back Malcolm before Grayson swoops in.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/izW2R/wJlRIUAz4r227khfg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205003500 -0500" stop="20261205023200 -0500">
+    <title lang="en">Scream 3</title>
+    <desc lang="en">It's terror times three in this pulse-pounding third film in the "Scream" franchise, which finds Ghostface targeting the cast of "Stab 3" while trying to lure Sidney Prescott out of hiding.</desc>
+    <date>2000</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205004400 -0500" stop="20261205025800 -0500">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205005200 -0500" stop="20261205015300 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205005200 -0500" stop="20261205015300 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205010400 -0500" stop="20261205025200 -0500">
+    <title lang="en">Death of a Unicorn</title>
+    <desc lang="en">A father (Paul Rudd) and daughter (Jenna Ortega) accidentally hit and kill a unicorn while en route to a weekend retreat, where his billionaire boss (Richard E. Grant) seeks to exploit the creature's miraculous curative properties.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Horror</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/tyqvJ/PHAyt_tCxvZlrELzg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205012400 -0500" stop="20261205021900 -0500">
+    <title lang="en">Pop Tarts &amp; Rat Tales</title>
+    <desc lang="en">As Jocelyn preps for her triumphant return, a leaked photo sends her team into crisis mode -- just as a journalist arrives to do an in-depth profile on her. Later, Jocelyn has a chance encounter with nightclub owner Tedros.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205015300 -0500" stop="20261205021500 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205015300 -0500" stop="20261205021500 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205021500 -0500" stop="20261205044500 -0500">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205021500 -0500" stop="20261205044500 -0500">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205021900 -0500" stop="20261205031100 -0500">
+    <title lang="en">Double Fantasy</title>
+    <desc lang="en">After clashing with her team over her new single, Jocelyn pushes herself to the limit on the set of her music video.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205023200 -0500" stop="20261205042400 -0500">
+    <title lang="en">Scream 4</title>
+    <desc lang="en">Sidney Prescott's return to Woodsboro sparks another rampage from the Ghostface killer in this slasher sequel.</desc>
+    <date>2011</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205025200 -0500" stop="20261205043700 -0500">
+    <title lang="en">Life of the Party</title>
+    <desc lang="en">Melissa McCarthy goes back to college in this raucous comedy that finds her playing a middle-aged mom on campus.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205025800 -0500" stop="20261205050800 -0500">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205000400 -0800" stop="20261205003400 -0800">
+    <title lang="en">The Holiday</title>
+    <desc lang="en">In Ibiza for Sam and Frank's 10-year anniversary, Alex finds herself on a couples' holiday with her ex-husband Lorcan and ex-fling Patrick, both of their new girlfriends, and Ruari as her plus one.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SdDmD/sXj7br1gn3j6oYRHw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205000600 -0800" stop="20261205003500 -0800">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205000800 -0800" stop="20261205003000 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205000800 -0800" stop="20261205003000 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205031100 -0500" stop="20261205035700 -0500">
+    <title lang="en">Daybreak</title>
+    <desc lang="en">When Tedros starts calling all the shots in Jocelyn’s life, some members of her team begin to grow suspicious.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205003000 -0800" stop="20261205005200 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205003000 -0800" stop="20261205005200 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205003400 -0800" stop="20261205010400 -0800">
+    <title lang="en">Desperate Measures</title>
+    <desc lang="en">After getting asked out on a date, Alex tries to make sense of where things stand with Patrick. As Ruari starts his internship at the agency, Sam and Alex attempt to win back Malcolm before Grayson swoops in.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/izW2R/wJlRIUAz4r227khfg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205003500 -0800" stop="20261205023200 -0800">
+    <title lang="en">Scream 3</title>
+    <desc lang="en">It's terror times three in this pulse-pounding third film in the "Scream" franchise, which finds Ghostface targeting the cast of "Stab 3" while trying to lure Sidney Prescott out of hiding.</desc>
+    <date>2000</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Suspense</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205004400 -0800" stop="20261205025800 -0800">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205005200 -0800" stop="20261205015300 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205005200 -0800" stop="20261205015300 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205035700 -0500" stop="20261205045700 -0500">
+    <title lang="en">Stars Belong to the World</title>
+    <desc lang="en">While fighting for the upper hand in her relationship with Tedros, Jocelyn becomes determined to introduce her new persona to the world. Later, Jocelyn's team discusses her increasing involvement with Tedros and his inner circle.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205010400 -0800" stop="20261205025200 -0800">
+    <title lang="en">Death of a Unicorn</title>
+    <desc lang="en">A father (Paul Rudd) and daughter (Jenna Ortega) accidentally hit and kill a unicorn while en route to a weekend retreat, where his billionaire boss (Richard E. Grant) seeks to exploit the creature's miraculous curative properties.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Horror</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/tyqvJ/PHAyt_tCxvZlrELzg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205012400 -0800" stop="20261205021900 -0800">
+    <title lang="en">Pop Tarts &amp; Rat Tales</title>
+    <desc lang="en">As Jocelyn preps for her triumphant return, a leaked photo sends her team into crisis mode -- just as a journalist arrives to do an in-depth profile on her. Later, Jocelyn has a chance encounter with nightclub owner Tedros.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205042400 -0500" stop="20261205052500 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205043700 -0500" stop="20261205054900 -0500">
+    <title lang="en">Color Theories by Julio Torres</title>
+    <desc lang="en">​In his second HBO comedy special, Peabody-winner Julio Torres (HBO's Fantasmas and Los Espookys) presents a helpful guide to understanding the world through his playful interpretations of colors.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Stand-Up</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/98dFb/0nMh_RJggDDVv4UhQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205044500 -0500" stop="20261205050800 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205044500 -0500" stop="20261205050800 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205015300 -0800" stop="20261205021500 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205015300 -0800" stop="20261205021500 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205045700 -0500" stop="20261205060500 -0500">
+    <title lang="en">Jocelyn Forever</title>
+    <desc lang="en">While planning a showcase for her upcoming tour, Jocelyn begins to take control of the relationships around her -- much to Tedros's dismay. Later, a meeting with Jocelyn disrupts Nikki's plans for Dyanne, as disturbing news about Jocelyn's ex emerges.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205050800 -0500" stop="20261205063800 -0500">
+    <title lang="en">The Iron Giant</title>
+    <desc lang="en">McCarthy-era Cold War fears resurface in this masterful animated adventure that follows a 9-year-old horror film fanatic that befriends a colossal yet gentle extraterrestrial robot that a paranoid government agent is intent on destroying.</desc>
+    <date>1999</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205050800 -0500" stop="20261205063800 -0500">
+    <title lang="en">The Iron Giant</title>
+    <desc lang="en">McCarthy-era Cold War fears resurface in this masterful animated adventure that follows a 9-year-old horror film fanatic that befriends a colossal yet gentle extraterrestrial robot that a paranoid government agent is intent on destroying.</desc>
+    <date>1999</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205050800 -0500" stop="20261205070700 -0500">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205021500 -0800" stop="20261205044500 -0800">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205021500 -0800" stop="20261205044500 -0800">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205021900 -0800" stop="20261205031100 -0800">
+    <title lang="en">Double Fantasy</title>
+    <desc lang="en">After clashing with her team over her new single, Jocelyn pushes herself to the limit on the set of her music video.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205052500 -0500" stop="20261205071000 -0500">
+    <title lang="en">Dirty Harry</title>
+    <desc lang="en">Clint Eastwood is Inspector Harry Callahan, who takes on a serial killer in San Francisco. Determined to deliver justice at any cost, he challenges both the sadistic criminal and the police bureaucracy to fulfill his duty.</desc>
+    <date>1971</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205023200 -0800" stop="20261205042400 -0800">
+    <title lang="en">Scream 4</title>
+    <desc lang="en">Sidney Prescott's return to Woodsboro sparks another rampage from the Ghostface killer in this slasher sequel.</desc>
+    <date>2011</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205054900 -0500" stop="20261205065300 -0500">
+    <title lang="en">Whitmer Thomas: Terminal Crew of Dudes</title>
+    <desc lang="en">In his second HBO special, Whitmer Thomas digs into his adolescent years, longtime friendships, and ongoing quest to be cool.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xzTBp/KGrGTTF7F6cfRozhA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205025200 -0800" stop="20261205043700 -0800">
+    <title lang="en">Life of the Party</title>
+    <desc lang="en">Melissa McCarthy goes back to college in this raucous comedy that finds her playing a middle-aged mom on campus.</desc>
+    <date>2018</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205025800 -0800" stop="20261205050800 -0800">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205060500 -0500" stop="20261205074800 -0500">
+    <title lang="en">The Moment</title>
+    <desc lang="en">As her arena tour debut looms, a pop star (Charli xcx) finds herself caught inside the afterglow of a breakout summer in this sly backstage satire about ambition, excess, and the mounting pressure of what it costs to stay on top.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LYVDF/mhbPKRT8b5WSh9Rcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205031100 -0800" stop="20261205035700 -0800">
+    <title lang="en">Daybreak</title>
+    <desc lang="en">When Tedros starts calling all the shots in Jocelyn’s life, some members of her team begin to grow suspicious.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205063800 -0500" stop="20261205083200 -0500">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205063800 -0500" stop="20261205083200 -0500">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205065300 -0500" stop="20261205075100 -0500">
+    <title lang="en">Jim Jefferies: I Swear to God</title>
+    <desc lang="en">Rude, crude and lewd comic Jim Jefferies brings his unique brand of anecdotal humor to this stand-up special.</desc>
+    <date>2009</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205035700 -0800" stop="20261205045700 -0800">
+    <title lang="en">Stars Belong to the World</title>
+    <desc lang="en">While fighting for the upper hand in her relationship with Tedros, Jocelyn becomes determined to introduce her new persona to the world. Later, Jocelyn's team discusses her increasing involvement with Tedros and his inner circle.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205070700 -0500" stop="20261205084400 -0500">
+    <title lang="en">Our Towns</title>
+    <desc lang="en">Based on the bestselling book, this documentary looks at how small towns and cities respond to setbacks to find their way forward.</desc>
+    <date>2021</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lDiBZ/Fjs3Xch0yB7JrwtlA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205071000 -0500" stop="20261205085000 -0500">
+    <title lang="en">Happy Feet Two</title>
+    <desc lang="en">After a humiliating public experience, Mumble's son, Erik, runs away from home. With Mumble on a desperate search to find his boy, calamity strikes, leaving their entire penguin population trapped. Can Mumble and Erik find a way to save the day?</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Musical</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205042400 -0800" stop="20261205052500 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205043700 -0800" stop="20261205054900 -0800">
+    <title lang="en">Color Theories by Julio Torres</title>
+    <desc lang="en">​In his second HBO comedy special, Peabody-winner Julio Torres (HBO's Fantasmas and Los Espookys) presents a helpful guide to understanding the world through his playful interpretations of colors.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Stand-Up</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/98dFb/0nMh_RJggDDVv4UhQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205044500 -0800" stop="20261205050800 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205044500 -0800" stop="20261205050800 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205074800 -0500" stop="20261205103000 -0500">
+    <title lang="en">One Battle After Another</title>
+    <desc lang="en">Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces and she goes missing, Bob scrambles to find her.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205075100 -0500" stop="20261205090700 -0500">
+    <title lang="en">Chris Fleming: Live at the Palace</title>
+    <desc lang="en">From the Cadillac Palace Theatre in Chicago, comedian Chris Fleming bursts onto the screen with a fun and lighthearted blend of skillful storytelling and wild physicality in his first HBO stand-up special.</desc>
+    <date>2026</date>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Ml9vm/h2dCGBtN7pGFKs4Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205045700 -0800" stop="20261205060500 -0800">
+    <title lang="en">Jocelyn Forever</title>
+    <desc lang="en">While planning a showcase for her upcoming tour, Jocelyn begins to take control of the relationships around her -- much to Tedros's dismay. Later, a meeting with Jocelyn disrupts Nikki's plans for Dyanne, as disturbing news about Jocelyn's ex emerges.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205050800 -0800" stop="20261205063800 -0800">
+    <title lang="en">The Iron Giant</title>
+    <desc lang="en">McCarthy-era Cold War fears resurface in this masterful animated adventure that follows a 9-year-old horror film fanatic that befriends a colossal yet gentle extraterrestrial robot that a paranoid government agent is intent on destroying.</desc>
+    <date>1999</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261205050800 -0800" stop="20261205063800 -0800">
+    <title lang="en">The Iron Giant</title>
+    <desc lang="en">McCarthy-era Cold War fears resurface in this masterful animated adventure that follows a 9-year-old horror film fanatic that befriends a colossal yet gentle extraterrestrial robot that a paranoid government agent is intent on destroying.</desc>
+    <date>1999</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205050800 -0800" stop="20261205070700 -0800">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205052500 -0800" stop="20261205071000 -0800">
+    <title lang="en">Dirty Harry</title>
+    <desc lang="en">Clint Eastwood is Inspector Harry Callahan, who takes on a serial killer in San Francisco. Determined to deliver justice at any cost, he challenges both the sadistic criminal and the police bureaucracy to fulfill his duty.</desc>
+    <date>1971</date>
+    <category lang="en">Action</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205083200 -0500" stop="20261205092700 -0500">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205083200 -0500" stop="20261205092700 -0500">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205084400 -0500" stop="20261205102000 -0500">
+    <title lang="en">The Legend of Ochi</title>
+    <desc lang="en">In a remote village on the island of Carpathia, a shy farm girl named Yuri is raised to fear an elusive animal species known as ochi. But when Yuri discovers a wounded baby ochi has been left behind, she escapes on a quest to bring him home.</desc>
+    <date>2025</date>
+    <category lang="en">Epic Quests</category>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vX4wC/S6jDkXTLA-qf-HwsA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205054900 -0800" stop="20261205065300 -0800">
+    <title lang="en">Whitmer Thomas: Terminal Crew of Dudes</title>
+    <desc lang="en">In his second HBO special, Whitmer Thomas digs into his adolescent years, longtime friendships, and ongoing quest to be cool.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xzTBp/KGrGTTF7F6cfRozhA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205085000 -0500" stop="20261205104100 -0500">
+    <title lang="en">Ocean's Eight</title>
+    <desc lang="en">Ex-con Debbie Ocean (Danny's sister) organizes the ultimate team of cohorts to enact a daring heist: the theft of a $150 million necklace at the star-studded Met Gala.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205060500 -0800" stop="20261205074800 -0800">
+    <title lang="en">The Moment</title>
+    <desc lang="en">As her arena tour debut looms, a pop star (Charli xcx) finds herself caught inside the afterglow of a breakout summer in this sly backstage satire about ambition, excess, and the mounting pressure of what it costs to stay on top.</desc>
+    <date>2026</date>
+    <category lang="en">Offbeat</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thrillers</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/LYVDF/mhbPKRT8b5WSh9Rcw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205090700 -0500" stop="20261205103600 -0500">
+    <title lang="en">Alex Edelman: Just for Us</title>
+    <desc lang="en">In the wake of a string of anti-Semitic online threats, comedian Alex Edelman heads to Queens, where he covertly attends a meeting of white nationalists and comes face-to-face with the people behind the keyboards in this HBO comedy special.</desc>
+    <date>2024</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205092700 -0500" stop="20261205102800 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205092700 -0500" stop="20261205102800 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205063800 -0800" stop="20261205083200 -0800">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261205063800 -0800" stop="20261205083200 -0800">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205065300 -0800" stop="20261205075100 -0800">
+    <title lang="en">Jim Jefferies: I Swear to God</title>
+    <desc lang="en">Rude, crude and lewd comic Jim Jefferies brings his unique brand of anecdotal humor to this stand-up special.</desc>
+    <date>2009</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205070700 -0800" stop="20261205084400 -0800">
+    <title lang="en">Our Towns</title>
+    <desc lang="en">Based on the bestselling book, this documentary looks at how small towns and cities respond to setbacks to find their way forward.</desc>
+    <date>2021</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/lDiBZ/Fjs3Xch0yB7JrwtlA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205071000 -0800" stop="20261205085000 -0800">
+    <title lang="en">Happy Feet Two</title>
+    <desc lang="en">After a humiliating public experience, Mumble's son, Erik, runs away from home. With Mumble on a desperate search to find his boy, calamity strikes, leaving their entire penguin population trapped. Can Mumble and Erik find a way to save the day?</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Musical</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205102000 -0500" stop="20261205115500 -0500">
+    <title lang="en">The NeverEnding Story</title>
+    <desc lang="en">A lonely young boy with a love of books becomes drawn into a timeless world of fabulous creatures -- a world that only he can save from certain destruction.</desc>
+    <date>1984</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205102800 -0500" stop="20261205121700 -0500">
+    <title lang="en">Percy Jackson: Sea of Monsters</title>
+    <desc lang="en">Percy Jackson is starting to think that might have been a fluke. Is he a flash in the pan a one-quest wonder? When Percy learns he has a half-brother, he wonders if being the son of Poseidon might be more of a curse than a blessing.</desc>
+    <date>2013</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205102800 -0500" stop="20261205121600 -0500">
+    <title lang="en">Percy Jackson: Sea of Monsters</title>
+    <desc lang="en">Percy Jackson is starting to think that might have been a fluke. Is he a flash in the pan a one-quest wonder? When Percy learns he has a half-brother, he wonders if being the son of Poseidon might be more of a curse than a blessing.</desc>
+    <date>2013</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205103000 -0500" stop="20261205104600 -0500">
+    <title lang="en">The Family Meeting</title>
+    <desc lang="en">During a family meeting, a grandmother and granddaughter are forced to face their fears about growing old and growing up.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Family Relationships</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fXnzy/wj4umOIvom0uc1cqQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205103600 -0500" stop="20261205113700 -0500">
+    <title lang="en">Whitmer Thomas: Terminal Crew of Dudes</title>
+    <desc lang="en">In his second HBO special, Whitmer Thomas digs into his adolescent years, longtime friendships, and ongoing quest to be cool.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xzTBp/KGrGTTF7F6cfRozhA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205104100 -0500" stop="20261205111000 -0500">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205104600 -0500" stop="20261205120700 -0500">
+    <title lang="en">When You're Lost in the Darkness</title>
+    <desc lang="en">Twenty years after a fungal outbreak ravages the planet, survivors Joel and Tess are tasked with a mission that could change everything.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205074800 -0800" stop="20261205103000 -0800">
+    <title lang="en">One Battle After Another</title>
+    <desc lang="en">Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces and she goes missing, Bob scrambles to find her.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205075100 -0800" stop="20261205090700 -0800">
+    <title lang="en">Chris Fleming: Live at the Palace</title>
+    <desc lang="en">From the Cadillac Palace Theatre in Chicago, comedian Chris Fleming bursts onto the screen with a fun and lighthearted blend of skillful storytelling and wild physicality in his first HBO stand-up special.</desc>
+    <date>2026</date>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Ml9vm/h2dCGBtN7pGFKs4Sw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205111000 -0500" stop="20261205124500 -0500">
+    <title lang="en">Just Friends</title>
+    <desc lang="en">A recording industry executive comes face to face with his old high school crush -- a woman whose rejection of him turned him into a notorious womanizer. But now he realizes that she is his one true love.</desc>
+    <date>2005</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205083200 -0800" stop="20261205092700 -0800">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205083200 -0800" stop="20261205092700 -0800">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205113700 -0500" stop="20261205124000 -0500">
+    <title lang="en">Brett Goldstein: The Second Best Night of Your Life</title>
+    <desc lang="en">​Two-time Emmy®-winning actor, writer, comedian, and swimmer Brett Goldstein sets off on his next big adventure in his first HBO special.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205084400 -0800" stop="20261205102000 -0800">
+    <title lang="en">The Legend of Ochi</title>
+    <desc lang="en">In a remote village on the island of Carpathia, a shy farm girl named Yuri is raised to fear an elusive animal species known as ochi. But when Yuri discovers a wounded baby ochi has been left behind, she escapes on a quest to bring him home.</desc>
+    <date>2025</date>
+    <category lang="en">Epic Quests</category>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/vX4wC/S6jDkXTLA-qf-HwsA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205085000 -0800" stop="20261205104100 -0800">
+    <title lang="en">Ocean's Eight</title>
+    <desc lang="en">Ex-con Debbie Ocean (Danny's sister) organizes the ultimate team of cohorts to enact a daring heist: the theft of a $150 million necklace at the star-studded Met Gala.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205115500 -0500" stop="20261205134800 -0500">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205090700 -0800" stop="20261205103600 -0800">
+    <title lang="en">Alex Edelman: Just for Us</title>
+    <desc lang="en">In the wake of a string of anti-Semitic online threats, comedian Alex Edelman heads to Queens, where he covertly attends a meeting of white nationalists and comes face-to-face with the people behind the keyboards in this HBO comedy special.</desc>
+    <date>2024</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205120700 -0500" stop="20261205130000 -0500">
+    <title lang="en">Infected</title>
+    <desc lang="en">In 2003, an Indonesian scientist makes a devastating discovery. In 2023, now outside of the quarantine zone, Joel and Tess clash over Ellie’s fate as they navigate a long-abandoned Boston overrun with Infected.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205121600 -0500" stop="20261205124500 -0500">
+    <title lang="en">Finding Harry: The Craft Behind the Magic</title>
+    <desc lang="en">An exclusive look inside HBO's Harry Potter series, as told by the artists and craftspeople bringing new life to the beloved story.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nThmp/FoPlojjf9BSI6wGPA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205121700 -0500" stop="20261205124500 -0500">
+    <title lang="en">Finding Harry: The Craft Behind the Magic</title>
+    <desc lang="en">An exclusive look inside HBO's Harry Potter series, as told by the artists and craftspeople bringing new life to the beloved story.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nThmp/FoPlojjf9BSI6wGPA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205092700 -0800" stop="20261205102800 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205092700 -0800" stop="20261205102800 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205124000 -0500" stop="20261205131400 -0500">
+    <title lang="en">Release the Brown Fat</title>
+    <desc lang="en">Writer Greg Russo arrives at Ludlow College to support his daughter Katie as her marriage begins to implode.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/5XJ_R/E1RaT2tKHm7kcMGgQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205124500 -0500" stop="20261205142000 -0500">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205124500 -0500" stop="20261205142000 -0500">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205124500 -0500" stop="20261205134600 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205130000 -0500" stop="20261205141600 -0500">
+    <title lang="en">Long, Long Time</title>
+    <desc lang="en">Doomsday prepper Bill prepares to ride out the apocalypse alone ... until a mysterious stranger upends his plans. Years later, Joel and Ellie seek Bill's guidance -- and find themselves at a crossroads.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205131400 -0500" stop="20261205134400 -0500">
+    <title lang="en">Trousers</title>
+    <desc lang="en">When Katie’s future at Ludlow is thrown into question, Walt offers Greg a deal to keep them both on campus.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MWqdb/scDaHUZIZB3yE4PjQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205102000 -0800" stop="20261205115500 -0800">
+    <title lang="en">The NeverEnding Story</title>
+    <desc lang="en">A lonely young boy with a love of books becomes drawn into a timeless world of fabulous creatures -- a world that only he can save from certain destruction.</desc>
+    <date>1984</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205102800 -0800" stop="20261205121600 -0800">
+    <title lang="en">Percy Jackson: Sea of Monsters</title>
+    <desc lang="en">Percy Jackson is starting to think that might have been a fluke. Is he a flash in the pan a one-quest wonder? When Percy learns he has a half-brother, he wonders if being the son of Poseidon might be more of a curse than a blessing.</desc>
+    <date>2013</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261205102800 -0800" stop="20261205121700 -0800">
+    <title lang="en">Percy Jackson: Sea of Monsters</title>
+    <desc lang="en">Percy Jackson is starting to think that might have been a fluke. Is he a flash in the pan a one-quest wonder? When Percy learns he has a half-brother, he wonders if being the son of Poseidon might be more of a curse than a blessing.</desc>
+    <date>2013</date>
+    <category lang="en">Action</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205103000 -0800" stop="20261205104600 -0800">
+    <title lang="en">The Family Meeting</title>
+    <desc lang="en">During a family meeting, a grandmother and granddaughter are forced to face their fears about growing old and growing up.</desc>
+    <date>2023</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Family Relationships</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/fXnzy/wj4umOIvom0uc1cqQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205103600 -0800" stop="20261205113700 -0800">
+    <title lang="en">Whitmer Thomas: Terminal Crew of Dudes</title>
+    <desc lang="en">In his second HBO special, Whitmer Thomas digs into his adolescent years, longtime friendships, and ongoing quest to be cool.</desc>
+    <date>2026</date>
+    <category lang="en">Stand-Up Specials</category>
+    <category lang="en">Events</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Stand-Up</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/xzTBp/KGrGTTF7F6cfRozhA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205104100 -0800" stop="20261205111000 -0800">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205134400 -0500" stop="20261205141600 -0500">
+    <title lang="en">White Whale</title>
+    <desc lang="en">While Greg endures his first day of teaching at Ludlow, Katie struggles with her suspension. Later, Archie decides to help Sunny find a suitable advisor, and Dylan is presented with an unexpected new opportunity.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VtCIg/nQAS6QfXG4l1y2HzA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205104600 -0800" stop="20261205120700 -0800">
+    <title lang="en">When You're Lost in the Darkness</title>
+    <desc lang="en">Twenty years after a fungal outbreak ravages the planet, survivors Joel and Tess are tasked with a mission that could change everything.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205134600 -0500" stop="20261205143800 -0500">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205134800 -0500" stop="20261205153100 -0500">
+    <title lang="en">My Girl</title>
+    <desc lang="en">A lonely 11-year-old girl learns important lessons about life -- and death -- during the summer of 1972 in this touching comedy-drama.</desc>
+    <date>1991</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Period Piece</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205111000 -0800" stop="20261205124500 -0800">
+    <title lang="en">Just Friends</title>
+    <desc lang="en">A recording industry executive comes face to face with his old high school crush -- a woman whose rejection of him turned him into a notorious womanizer. But now he realizes that she is his one true love.</desc>
+    <date>2005</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205141600 -0500" stop="20261205145000 -0500">
+    <title lang="en">Angry, Like An Angry Person</title>
+    <desc lang="en">To avoid Walt's party, Greg throws himself into helping a student. With her suspension lifted, Katie contemplates casual dating.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/7xWUN/hEsyxkmVp87H7sDGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205141600 -0500" stop="20261205150200 -0500">
+    <title lang="en">Please Hold to My Hand</title>
+    <desc lang="en">After a harrowing trek across a desolate United States, Joel and Ellie find themselves navigating dangerous Kansas City on foot. Later, rebel leader Kathleen instigates a manhunt -- one that pits her violent civilian militia against the world's best hope.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205142000 -0500" stop="20261205155200 -0500">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205142000 -0500" stop="20261205155200 -0500">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205113700 -0800" stop="20261205124000 -0800">
+    <title lang="en">Brett Goldstein: The Second Best Night of Your Life</title>
+    <desc lang="en">​Two-time Emmy®-winning actor, writer, comedian, and swimmer Brett Goldstein sets off on his next big adventure in his first HBO special.</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205143800 -0500" stop="20261205150500 -0500">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205145000 -0500" stop="20261205152100 -0500">
+    <title lang="en">Mr. Razzles</title>
+    <desc lang="en">When his ex-wife Beth shows up for a dedication ceremony on campus, Greg starts to backslide into old habits. Later, Katie reconnects with Archie, and Dylan finds herself flourishing in her new role.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/e5MLi/co9SuqkJoXBNhwn9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205115500 -0800" stop="20261205134800 -0800">
+    <title lang="en">Free Willy</title>
+    <desc lang="en">An abandoned boy with a chip on his shoulder befriends an ill-fated killer whale at a water park.</desc>
+    <date>1993</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205150200 -0500" stop="20261205160200 -0500">
+    <title lang="en">Endure and Survive</title>
+    <desc lang="en">While attempting to evade the rebels, Joel and Ellie cross paths with the most wanted man in Kansas City. Kathleen continues her hunt.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205150500 -0500" stop="20261205152600 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205120700 -0800" stop="20261205130000 -0800">
+    <title lang="en">Infected</title>
+    <desc lang="en">In 2003, an Indonesian scientist makes a devastating discovery. In 2023, now outside of the quarantine zone, Joel and Tess clash over Ellie’s fate as they navigate a long-abandoned Boston overrun with Infected.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205121600 -0800" stop="20261205124500 -0800">
+    <title lang="en">Finding Harry: The Craft Behind the Magic</title>
+    <desc lang="en">An exclusive look inside HBO's Harry Potter series, as told by the artists and craftspeople bringing new life to the beloved story.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nThmp/FoPlojjf9BSI6wGPA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205121700 -0800" stop="20261205124500 -0800">
+    <title lang="en">Finding Harry: The Craft Behind the Magic</title>
+    <desc lang="en">An exclusive look inside HBO's Harry Potter series, as told by the artists and craftspeople bringing new life to the beloved story.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nThmp/FoPlojjf9BSI6wGPA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205152100 -0500" stop="20261205155200 -0500">
+    <title lang="en">Cop Hawk</title>
+    <desc lang="en">While relishing in his new fling, Greg offers a struggling Tommy a place to crash. Later, Katie confronts the student behind some personal campus graffiti, Dylan impresses Walt in her new role, and Sunny wrestles with a prestigious job offer.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/jvqLl/lYbVQ2NoepX_wG78w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205152600 -0500" stop="20261205174500 -0500">
+    <title lang="en">Jerry Maguire</title>
+    <desc lang="en">Hot-shot sports agent Jerry Maguire loses his job and is forced to start over with a single client and one employee -- a single mother who leaves everything to work with him. Directed by Cameron Crowe, the film received five Oscar nominations.</desc>
+    <date>1996</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205153100 -0500" stop="20261205171000 -0500">
+    <title lang="en">Matilda</title>
+    <desc lang="en">Danny DeVito directs this classic based on the eponymous novel by Roald Dahl that follows the story of Matilda, a young girl who uses her wits and telekinetic powers to deal with her cruel parents and her scary headmistress, Trunchbull.</desc>
+    <date>1996</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205124000 -0800" stop="20261205131400 -0800">
+    <title lang="en">Release the Brown Fat</title>
+    <desc lang="en">Writer Greg Russo arrives at Ludlow College to support his daughter Katie as her marriage begins to implode.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/5XJ_R/E1RaT2tKHm7kcMGgQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205124500 -0800" stop="20261205142000 -0800">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205124500 -0800" stop="20261205142000 -0800">
+    <title lang="en">Seized</title>
+    <desc lang="en">After being raided by police, a small-town Kansas newspaper makes national headlines and wages a fight for a free press.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Change Makers</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/zzXQl/iFx7CJnqtTlGxjJdw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205124500 -0800" stop="20261205134600 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205155200 -0500" stop="20261205162300 -0500">
+    <title lang="en">All the Dogs' Names</title>
+    <desc lang="en">Greg, Cristle, and Tommy attempt a return to normalcy after an embarrassing mishap. Meanwhile, Archie meets Sunny's father, Walt offers Dylan a new position following Dean Riggs' return, and Katie deals with her evolving feelings for Archie.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Yc5uC/WEFN7ta7NSPkHyXDQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205155200 -0500" stop="20261205161400 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205155200 -0500" stop="20261205161400 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205130000 -0800" stop="20261205141600 -0800">
+    <title lang="en">Long, Long Time</title>
+    <desc lang="en">Doomsday prepper Bill prepares to ride out the apocalypse alone ... until a mysterious stranger upends his plans. Years later, Joel and Ellie seek Bill's guidance -- and find themselves at a crossroads.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205160200 -0500" stop="20261205170100 -0500">
+    <title lang="en">Kin</title>
+    <desc lang="en">After months of traveling, Joel and Ellie receive a grave warning about what lies ahead. Later, Ellie learns more about Joel’s past -- while Joel tries his best to forget.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205131400 -0800" stop="20261205134400 -0800">
+    <title lang="en">Trousers</title>
+    <desc lang="en">When Katie’s future at Ludlow is thrown into question, Walt offers Greg a deal to keep them both on campus.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MWqdb/scDaHUZIZB3yE4PjQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205161400 -0500" stop="20261205171500 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205161400 -0500" stop="20261205171500 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205162300 -0500" stop="20261205165300 -0500">
+    <title lang="en">Nobody Spook It</title>
+    <desc lang="en">While Greg tries to support an increasingly emotional Katie, Dylan attempts to steer a promising student towards poetry. Later, Sunny is delighted when Archie starts to engage more with her pregnancy.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l4vNm/sTiDnFW9g01E-Vh_Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205134400 -0800" stop="20261205141600 -0800">
+    <title lang="en">White Whale</title>
+    <desc lang="en">While Greg endures his first day of teaching at Ludlow, Katie struggles with her suspension. Later, Archie decides to help Sunny find a suitable advisor, and Dylan is presented with an unexpected new opportunity.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VtCIg/nQAS6QfXG4l1y2HzA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205134600 -0800" stop="20261205143800 -0800">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205134800 -0800" stop="20261205153100 -0800">
+    <title lang="en">My Girl</title>
+    <desc lang="en">A lonely 11-year-old girl learns important lessons about life -- and death -- during the summer of 1972 in this touching comedy-drama.</desc>
+    <date>1991</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Comedy-Drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Period Piece</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205165300 -0500" stop="20261205172400 -0500">
+    <title lang="en">Ludlow’s Fourth Hottest Professor</title>
+    <desc lang="en">Thriving in and out of the classroom, Greg empowers the hockey team before a key game. Meanwhile, Archie receives feedback on his book and Katie focuses on getting tenure – which reveals the extent of her parents’ involvement in her life.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SxQmU/P80mXEcCF6fdeJRrg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205170100 -0500" stop="20261205175700 -0500">
+    <title lang="en">Left Behind</title>
+    <desc lang="en">As Joel fights to survive, Ellie's struggle to save him stirs memories of her life in a FEDRA orphanage. Weeks before meeting Joel, Ellie recalls joining her best friend Riley for a night to remember … one that will change the fate of the world forever.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205171000 -0500" stop="20261205184600 -0500">
+    <title lang="en">Paddington</title>
+    <desc lang="en">A young Peruvian bear travels to London in search of a home. Finding himself lost at Paddington Station, he begins to realize that city life is not all he had imagined -- until he meets the kind Brown family, who offer him a temporary haven.</desc>
+    <date>2014</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-east" start="20261205171500 -0500" stop="20261205181000 -0500">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205171500 -0500" stop="20261205181000 -0500">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205141600 -0800" stop="20261205145000 -0800">
+    <title lang="en">Angry, Like An Angry Person</title>
+    <desc lang="en">To avoid Walt's party, Greg throws himself into helping a student. With her suspension lifted, Katie contemplates casual dating.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/7xWUN/hEsyxkmVp87H7sDGw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205141600 -0800" stop="20261205150200 -0800">
+    <title lang="en">Please Hold to My Hand</title>
+    <desc lang="en">After a harrowing trek across a desolate United States, Joel and Ellie find themselves navigating dangerous Kansas City on foot. Later, rebel leader Kathleen instigates a manhunt -- one that pits her violent civilian militia against the world's best hope.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205142000 -0800" stop="20261205155200 -0800">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205142000 -0800" stop="20261205155200 -0800">
+    <title lang="en">The Day the Earth Blew Up: A Looney Tunes Movie</title>
+    <desc lang="en">Porky Pig and Daffy Duck are Earth's only hope when facing the threat of alien invasion in this richly-crafted, hand-drawn 2D animated adventure that marks the first fully-animated feature-length film in Looney Tunes history.</desc>
+    <date>2025</date>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Family Laughs</category>
+    <category lang="en">Animated Movies</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YotvU/fvXJ3eFmqN2GVhTBQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205172400 -0500" stop="20261205175500 -0500">
+    <title lang="en">Songs for Raisa</title>
+    <desc lang="en">After setting boundaries with her parents, Katie makes a decision about her marriage to Archie – who has his own talk with Sunny about the future. Then, as he grapples with Katie's independence, Greg prepares to say goodbye to his semester at Ludlow.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gkbql/Qrg0T34ssIPU-PTEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205143800 -0800" stop="20261205150500 -0800">
+    <title lang="en">Wine</title>
+    <desc lang="en">Oobah attempts to disrupt the wine industry by re-packaging undrinkable smoke-tainted wine as a premium product selling for $500.</desc>
+    <date>2026</date>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Variety, Talk &amp; Sketch</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/nmQWV/OSFAxmUNXDQEd2xvw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205174500 -0500" stop="20261205184400 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205145000 -0800" stop="20261205152100 -0800">
+    <title lang="en">Mr. Razzles</title>
+    <desc lang="en">When his ex-wife Beth shows up for a dedication ceremony on campus, Greg starts to backslide into old habits. Later, Katie reconnects with Archie, and Dylan finds herself flourishing in her new role.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/e5MLi/co9SuqkJoXBNhwn9g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205175500 -0500" stop="20261205202400 -0500">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205175700 -0500" stop="20261205184800 -0500">
+    <title lang="en">When We Are in Need</title>
+    <desc lang="en">After crossing paths with a vengeful group of survivors, Ellie's fighting spirit draws unwanted attention from its leader. Still battling for his life, a weakened Joel faces off with a hunting party out for blood.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205150200 -0800" stop="20261205160200 -0800">
+    <title lang="en">Endure and Survive</title>
+    <desc lang="en">While attempting to evade the rebels, Joel and Ellie cross paths with the most wanted man in Kansas City. Kathleen continues her hunt.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205150500 -0800" stop="20261205152600 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205181000 -0500" stop="20261205200000 -0500">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205181000 -0500" stop="20261205200000 -0500">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205152100 -0800" stop="20261205155200 -0800">
+    <title lang="en">Cop Hawk</title>
+    <desc lang="en">While relishing in his new fling, Greg offers a struggling Tommy a place to crash. Later, Katie confronts the student behind some personal campus graffiti, Dylan impresses Walt in her new role, and Sunny wrestles with a prestigious job offer.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/jvqLl/lYbVQ2NoepX_wG78w.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205152600 -0800" stop="20261205174500 -0800">
+    <title lang="en">Jerry Maguire</title>
+    <desc lang="en">Hot-shot sports agent Jerry Maguire loses his job and is forced to start over with a single client and one employee -- a single mother who leaves everything to work with him. Directed by Cameron Crowe, the film received five Oscar nominations.</desc>
+    <date>1996</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Romance</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205153100 -0800" stop="20261205171000 -0800">
+    <title lang="en">Matilda</title>
+    <desc lang="en">Danny DeVito directs this classic based on the eponymous novel by Roald Dahl that follows the story of Matilda, a young girl who uses her wits and telekinetic powers to deal with her cruel parents and her scary headmistress, Trunchbull.</desc>
+    <date>1996</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205184400 -0500" stop="20261205190600 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205184600 -0500" stop="20261205203000 -0500">
+    <title lang="en">Paddington 2</title>
+    <desc lang="en">Paddington spots a pop-up book in an antique shop -- the perfect present for his beloved aunt's 100th birthday. When a thief steals the prized book, Paddington embarks on an epic quest to unmask the culprit before her big celebration.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205184800 -0500" stop="20261205193200 -0500">
+    <title lang="en">Look for the Light</title>
+    <desc lang="en">After being pursued by Infected, a pregnant Anna places her trust in a lifelong friend. Years later, Ellie is forced to grapple with the emotional toll of her journey, while Joel faces a devastating decision of his own.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205155200 -0800" stop="20261205162300 -0800">
+    <title lang="en">All the Dogs' Names</title>
+    <desc lang="en">Greg, Cristle, and Tommy attempt a return to normalcy after an embarrassing mishap. Meanwhile, Archie meets Sunny's father, Walt offers Dylan a new position following Dean Riggs' return, and Katie deals with her evolving feelings for Archie.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Yc5uC/WEFN7ta7NSPkHyXDQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205155200 -0800" stop="20261205161400 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205155200 -0800" stop="20261205161400 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205160200 -0800" stop="20261205170100 -0800">
+    <title lang="en">Kin</title>
+    <desc lang="en">After months of traveling, Joel and Ellie receive a grave warning about what lies ahead. Later, Ellie learns more about Joel’s past -- while Joel tries his best to forget.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205190600 -0500" stop="20261205212000 -0500">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205161400 -0800" stop="20261205171500 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205161400 -0800" stop="20261205171500 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205162300 -0800" stop="20261205165300 -0800">
+    <title lang="en">Nobody Spook It</title>
+    <desc lang="en">While Greg tries to support an increasingly emotional Katie, Dylan attempts to steer a promising student towards poetry. Later, Sunny is delighted when Archie starts to engage more with her pregnancy.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/l4vNm/sTiDnFW9g01E-Vh_Q.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205193200 -0500" stop="20261205203100 -0500">
+    <title lang="en">Future Days</title>
+    <desc lang="en">Five years after the events in Salt Lake City, a now 19-year-old Ellie makes a discovery while on patrol with her best friend Dina. Back in Jackson Hole, Joel seeks help to mend his relationship with Ellie.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/i28X2/2n3oYVFfpKPPmXSOA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205165300 -0800" stop="20261205172400 -0800">
+    <title lang="en">Ludlow’s Fourth Hottest Professor</title>
+    <desc lang="en">Thriving in and out of the classroom, Greg empowers the hockey team before a key game. Meanwhile, Archie receives feedback on his book and Katie focuses on getting tenure – which reveals the extent of her parents’ involvement in her life.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/SxQmU/P80mXEcCF6fdeJRrg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205200000 -0500" stop="20261205213300 -0500">
+    <title lang="en">I Want Your Sex</title>
+    <desc lang="en">When renowned artist Erika Tracey breaks down office boundaries and takes her assistant Elliot on as her sexual muse, their sexually charged relationship makes the young man question his own desires and boundaries.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cOpNG/b0Wnqqdi8vhLcAaZw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205200000 -0500" stop="20261205213300 -0500">
+    <title lang="en">I Want Your Sex</title>
+    <desc lang="en">When renowned artist Erika Tracey breaks down office boundaries and takes her assistant Elliot on as her sexual muse, their sexually charged relationship makes the young man question his own desires and boundaries.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cOpNG/b0Wnqqdi8vhLcAaZw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205170100 -0800" stop="20261205175700 -0800">
+    <title lang="en">Left Behind</title>
+    <desc lang="en">As Joel fights to survive, Ellie's struggle to save him stirs memories of her life in a FEDRA orphanage. Weeks before meeting Joel, Ellie recalls joining her best friend Riley for a night to remember … one that will change the fate of the world forever.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205171000 -0800" stop="20261205184600 -0800">
+    <title lang="en">Paddington</title>
+    <desc lang="en">A young Peruvian bear travels to London in search of a home. Finding himself lost at Paddington Station, he begins to realize that city life is not all he had imagined -- until he meets the kind Brown family, who offer him a temporary haven.</desc>
+    <date>2014</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205171500 -0800" stop="20261205181000 -0800">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205171500 -0800" stop="20261205181000 -0800">
+    <title lang="en">Dinner Is Served</title>
+    <desc lang="en">Larry tries to figure out a way forward after discovering the source of his father’s troubles. At the Presidential Dinner, the standoff between Bertha and Agnes intensifies, while George’s continued deterioration draws the wrong kind of attention.</desc>
+    <date>2026</date>
+    <category lang="en">Period Pieces</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/ScUT-/I_nuxZLwR68SOTN3g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205202400 -0500" stop="20261205215400 -0500">
+    <title lang="en">A Very Harold &amp; Kumar 3D Christmas</title>
+    <desc lang="en">Harold and Kumar go on a Christmas Eve bender while trying to replace Harold's father-in law's prized Christmas tree.</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205172400 -0800" stop="20261205175500 -0800">
+    <title lang="en">Songs for Raisa</title>
+    <desc lang="en">After setting boundaries with her parents, Katie makes a decision about her marriage to Archie – who has his own talk with Sunny about the future. Then, as he grapples with Katie's independence, Greg prepares to say goodbye to his semester at Ludlow.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gkbql/Qrg0T34ssIPU-PTEA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205203000 -0500" stop="20261205220700 -0500">
+    <title lang="en">Smallfoot</title>
+    <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed -- a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in his community's good graces.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205203100 -0500" stop="20261205212800 -0500">
+    <title lang="en">Through the Valley</title>
+    <desc lang="en">As a storm brews in the mountains, the people of Jackson Hole prepare for the worst amid increased sightings of Infected. Meanwhile, Abby weighs her options.</desc>
+    <date>2025</date>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/GJUVk/WYAT8EsXCYPuyg53g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205174500 -0800" stop="20261205184400 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205175500 -0800" stop="20261205202400 -0800">
+    <title lang="en">Eddington</title>
+    <desc lang="en">A standoff between a small-town sheriff (Joaquin Phoenix) and mayor (Pedro Pascal) sparks a powder keg as neighbor is pitted against neighbor in May of 2020 in Eddington, New Mexico. A provocative, era-defining thriller from Ari Aster (Hereditary).</desc>
+    <date>2025</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Westerns</category>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/Oz4BB/Jfiy-hn1Db6fGy4qw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205175700 -0800" stop="20261205184800 -0800">
+    <title lang="en">When We Are in Need</title>
+    <desc lang="en">After crossing paths with a vengeful group of survivors, Ellie's fighting spirit draws unwanted attention from its leader. Still battling for his life, a weakened Joel faces off with a hunting party out for blood.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205181000 -0800" stop="20261205200000 -0800">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205181000 -0800" stop="20261205200000 -0800">
+    <title lang="en">The Invite</title>
+    <desc lang="en">Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Drama</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/YZQ7r/hZ627MC_8x2WThONg.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205212000 -0500" stop="20261205233000 -0500">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205212800 -0500" stop="20261205222500 -0500">
+    <title lang="en">The Path</title>
+    <desc lang="en">After Dina shares crucial information, Ellie prepares to petition the town council, even while she struggles with her deep emotional scars. On the outskirts of Seattle, a religious sect attempts to flee a war – raising questions on what lies ahead.</desc>
+    <date>2025</date>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MhFGN/ueDinJVQXeadrwSEQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205213300 -0500" stop="20261205223500 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205213300 -0500" stop="20261205223500 -0500">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205184400 -0800" stop="20261205190600 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205184600 -0800" stop="20261205203000 -0800">
+    <title lang="en">Paddington 2</title>
+    <desc lang="en">Paddington spots a pop-up book in an antique shop -- the perfect present for his beloved aunt's 100th birthday. When a thief steals the prized book, Paddington embarks on an epic quest to unmask the culprit before her big celebration.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205184800 -0800" stop="20261205193200 -0800">
+    <title lang="en">Look for the Light</title>
+    <desc lang="en">After being pursued by Infected, a pregnant Anna places her trust in a lifelong friend. Years later, Ellie is forced to grapple with the emotional toll of her journey, while Joel faces a devastating decision of his own.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Horror</category>
+    <category lang="en">Science Fiction</category>
+    <category lang="en">Thriller</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205215400 -0500" stop="20261205233300 -0500">
+    <title lang="en">Christmas with the Kranks</title>
+    <desc lang="en">Tim Allen and Jamie Lee Curtis star in this Christmas comedy as a married couple who decides to skip Christmas since her daughter is in Peru. But when she decides to come home at the last minute, they must rush to get Christmas set up for her.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205190600 -0800" stop="20261205212000 -0800">
+    <title lang="en">Creed</title>
+    <desc lang="en">Long-retired boxer Rocky Balboa agrees to train Apollo Creed's son to become a fighter, even as the former champ battles an opponent deadlier than any he ever faced in the ring.</desc>
+    <date>2015</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205220700 -0500" stop="20261205234100 -0500">
+    <title lang="en">The Land of Sometimes</title>
+    <desc lang="en">On Christmas Eve, twins Alfie and Elise wish for things beyond their reach. That evening they are visited by The Wish Collector, who takes them on a journey to a strange and magical world.</desc>
+    <date>2026</date>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Animated Movies</category>
+    <category lang="en">Holiday</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mISsV/eIaLJ80QhRL6wgN8g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205222500 -0500" stop="20261205231800 -0500">
+    <title lang="en">Day One</title>
+    <desc lang="en">In 2018, Seattle FEDRA confronts an unexpected foe. Ten years later, Ellie and Dina find themselves in the middle of a bloody battle between the zealous Seraphites and a ruthless militia.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/IBEz2/HAtX--f9CRt40d7Cw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205193200 -0800" stop="20261205203100 -0800">
+    <title lang="en">Future Days</title>
+    <desc lang="en">Five years after the events in Salt Lake City, a now 19-year-old Ellie makes a discovery while on patrol with her best friend Dina. Back in Jackson Hole, Joel seeks help to mend his relationship with Ellie.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/i28X2/2n3oYVFfpKPPmXSOA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205223500 -0500" stop="20261205225700 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205223500 -0500" stop="20261205225700 -0500">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-east" start="20261205225700 -0500" stop="20261206004900 -0500">
+    <title lang="en">Miss Congeniality</title>
+    <desc lang="en">A frumpy FBI agent undergoes a dramatic makeover when she goes undercover as a beauty pageant contestant. in order to capture a terrorist.</desc>
+    <date>2000</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classic</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigation</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-east" start="20261205225700 -0500" stop="20261206004900 -0500">
+    <title lang="en">Miss Congeniality</title>
+    <desc lang="en">A frumpy FBI agent undergoes a dramatic makeover when she goes undercover as a beauty pageant contestant. in order to capture a terrorist.</desc>
+    <date>2000</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classic</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigation</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205200000 -0800" stop="20261205213300 -0800">
+    <title lang="en">I Want Your Sex</title>
+    <desc lang="en">When renowned artist Erika Tracey breaks down office boundaries and takes her assistant Elliot on as her sexual muse, their sexually charged relationship makes the young man question his own desires and boundaries.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cOpNG/b0Wnqqdi8vhLcAaZw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205200000 -0800" stop="20261205213300 -0800">
+    <title lang="en">I Want Your Sex</title>
+    <desc lang="en">When renowned artist Erika Tracey breaks down office boundaries and takes her assistant Elliot on as her sexual muse, their sexually charged relationship makes the young man question his own desires and boundaries.</desc>
+    <date>2026</date>
+    <category lang="en">Romantic Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/cOpNG/b0Wnqqdi8vhLcAaZw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-east" start="20261205231800 -0500" stop="20261206000300 -0500">
+    <title lang="en">Feel Her Love</title>
+    <desc lang="en">The WLF makes a dangerous discovery... at a great cost. Later, Ellie must decide whether to continue with her plan – and risk putting Dina in danger – or give up on her quest for justice.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Dystopian</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/CSSrH/6Xv33CMvO1pSwkqkw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205202400 -0800" stop="20261205215400 -0800">
+    <title lang="en">A Very Harold &amp; Kumar 3D Christmas</title>
+    <desc lang="en">Harold and Kumar go on a Christmas Eve bender while trying to replace Harold's father-in law's prized Christmas tree.</desc>
+    <date>2011</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205203000 -0800" stop="20261205220700 -0800">
+    <title lang="en">Smallfoot</title>
+    <desc lang="en">Migo is a friendly Yeti who discovers something that he didn't know existed -- a human. When his fellow villagers refuse to believe him, Migo embarks on an epic journey to find the mysterious creature that can put him back in his community's good graces.</desc>
+    <date>2018</date>
+    <category lang="en">Adventure</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Kids &amp; Family</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-east" start="20261205233000 -0500" stop="20261206012700 -0500">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205203100 -0800" stop="20261205212800 -0800">
+    <title lang="en">Through the Valley</title>
+    <desc lang="en">As a storm brews in the mountains, the people of Jackson Hole prepare for the worst amid increased sightings of Infected. Meanwhile, Abby weighs her options.</desc>
+    <date>2025</date>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/GJUVk/WYAT8EsXCYPuyg53g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-east" start="20261205233300 -0500" stop="20261206000600 -0500">
+    <title lang="en">Livingston</title>
+    <desc lang="en">Robert Livingston takes a first pass at the Declaration of Independence. Rosa Parks settles in for an uncomfortable bus ride.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gF-l7/zG8iS04TMtNARIMOQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-east" start="20261205234100 -0500" stop="20261206015100 -0500">
+    <title lang="en">Superman</title>
+    <desc lang="en">When Superman is drawn into conflicts both abroad and at home, his actions to protect humankind are questioned, and his vulnerability allows tech billionaire Lex Luthor to leverage the opportunity to get Superman out of the way for good.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205212000 -0800" stop="20261205233000 -0800">
+    <title lang="en">Creed II</title>
+    <desc lang="en">Adonis Creed struggles to maintain balance between boxing and his family life. When he's challenged by Viktor Drago, the son of the boxer who killed Adonis' father Apollo decades earlier, Adonis and Rocky Balboa face the fight and their legacy together.</desc>
+    <date>2018</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205212800 -0800" stop="20261205222500 -0800">
+    <title lang="en">The Path</title>
+    <desc lang="en">After Dina shares crucial information, Ellie prepares to petition the town council, even while she struggles with her deep emotional scars. On the outskirts of Seattle, a religious sect attempts to flee a war – raising questions on what lies ahead.</desc>
+    <date>2025</date>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/MhFGN/ueDinJVQXeadrwSEQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205213300 -0800" stop="20261205223500 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205213300 -0800" stop="20261205223500 -0800">
+    <title lang="en">Chicago</title>
+    <desc lang="en">At The Chicago Theater, Karen and Georgia dig into the shocking hate crime murders of a prominent mid-western hairstylist and a noted cosmetic surgeon and then tell the tale of Alice Clement – the first female detective in the Prohibition-era city.</desc>
+    <date>2026</date>
+    <category lang="en">Investigations</category>
+    <category lang="en">Documentaries</category>
+    <category lang="en">Crime</category>
+    <category lang="en">True Crime</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/DPRd-/z0yXEsBtfF4yFKskA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205215400 -0800" stop="20261205233300 -0800">
+    <title lang="en">Christmas with the Kranks</title>
+    <desc lang="en">Tim Allen and Jamie Lee Curtis star in this Christmas comedy as a married couple who decides to skip Christmas since her daughter is in Peru. But when she decides to come home at the last minute, they must rush to get Christmas set up for her.</desc>
+    <date>2004</date>
+    <category lang="en">Comedy</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205220700 -0800" stop="20261205234100 -0800">
+    <title lang="en">The Land of Sometimes</title>
+    <desc lang="en">On Christmas Eve, twins Alfie and Elise wish for things beyond their reach. That evening they are visited by The Wish Collector, who takes them on a journey to a strange and magical world.</desc>
+    <date>2026</date>
+    <category lang="en">Family Adventures</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Kids &amp; Family</category>
+    <category lang="en">Animated Movies</category>
+    <category lang="en">Holiday</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/mISsV/eIaLJ80QhRL6wgN8g.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205222500 -0800" stop="20261205231800 -0800">
+    <title lang="en">Day One</title>
+    <desc lang="en">In 2018, Seattle FEDRA confronts an unexpected foe. Ten years later, Ellie and Dina find themselves in the middle of a bloody battle between the zealous Seraphites and a ruthless militia.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Dystopian</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/IBEz2/HAtX--f9CRt40d7Cw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205223500 -0800" stop="20261205225700 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-west" start="20261205223500 -0800" stop="20261205225700 -0800">
+    <title lang="en">Hurricane Party</title>
+    <desc lang="en">During Hurricane Irma, a fun-loving daredevil from Naples evacuates his family, but takes the opportunity to throw a party for his buddies. When booze, fireworks, and gunfire aren't enough, he attempts to kitesurf into 150-mph winds.</desc>
+    <date>2026</date>
+    <category lang="en">Dark Comedy</category>
+    <category lang="en">Comedy</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/VWiCg/yKVYMjewqho1VZZSA.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-latino-west" start="20261205225700 -0800" stop="20261206004900 -0800">
+    <title lang="en">Miss Congeniality</title>
+    <desc lang="en">A frumpy FBI agent undergoes a dramatic makeover when she goes undercover as a beauty pageant contestant. in order to capture a terrorist.</desc>
+    <date>2000</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classic</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigation</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-west" start="20261205225700 -0800" stop="20261206004900 -0800">
+    <title lang="en">Miss Congeniality</title>
+    <desc lang="en">A frumpy FBI agent undergoes a dramatic makeover when she goes undercover as a beauty pageant contestant. in order to capture a terrorist.</desc>
+    <date>2000</date>
+    <category lang="en">Action</category>
+    <category lang="en">Classic</category>
+    <category lang="en">Comedy</category>
+    <category lang="en">Crime</category>
+    <category lang="en">Investigation</category>
+    <category lang="en">Romance</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-signature-west" start="20261205231800 -0800" stop="20261206000300 -0800">
+    <title lang="en">Feel Her Love</title>
+    <desc lang="en">The WLF makes a dangerous discovery... at a great cost. Later, Ellie must decide whether to continue with her plan – and risk putting Dina in danger – or give up on her quest for justice.</desc>
+    <date>2025</date>
+    <category lang="en">Drama</category>
+    <category lang="en">Fantasy &amp; Sci-Fi</category>
+    <category lang="en">Dystopian</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/CSSrH/6Xv33CMvO1pSwkqkw.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo2-west" start="20261205233000 -0800" stop="20261206012700 -0800">
+    <title lang="en">Creed III</title>
+    <desc lang="en">Adonis Creed must face his former friend in the ring. But it's more than just a fight, and to settle the score, Creed must put his future on the line.</desc>
+    <date>2023</date>
+    <category lang="en">Action</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Sports</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+  <programme channel="hbo-comedy-west" start="20261205233300 -0800" stop="20261206000600 -0800">
+    <title lang="en">Livingston</title>
+    <desc lang="en">Robert Livingston takes a first pass at the Declaration of Independence. Rosa Parks settles in for an uncomfortable bus ride.</desc>
+    <date>2026</date>
+    <category lang="en">Comedy</category>
+    <category lang="en">Offbeat</category>
+    <icon src="https://images.cdn.prd.api.discomax.com/gF-l7/zG8iS04TMtNARIMOQ.jpeg?f=jpg&amp;q=75&amp;w=640" />
+  </programme>
+  <programme channel="hbo-zone-west" start="20261205234100 -0800" stop="20261206015100 -0800">
+    <title lang="en">Superman</title>
+    <desc lang="en">When Superman is drawn into conflicts both abroad and at home, his actions to protect humankind are questioned, and his vulnerability allows tech billionaire Lex Luthor to leverage the opportunity to get Superman out of the way for good.</desc>
+    <date>2025</date>
+    <category lang="en">Action</category>
+    <category lang="en">Adventure</category>
+    <category lang="en">Fantasy</category>
+    <category lang="en">Science Fiction</category>
+    <icon src="https://www.hbo.com/img/hbo-logo-blk.svg" />
+  </programme>
+</tv>
